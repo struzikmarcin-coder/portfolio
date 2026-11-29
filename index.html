@@ -108,7 +108,8 @@ h1{font-size:clamp(40px,6.4vw,78px);line-height:1.02;letter-spacing:-.035em;font
 .logos{padding-block:clamp(40px,6vw,64px)}
 .logos p{color:var(--dim);font-size:14.5px;margin:0 0 22px}
 .logo-row{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(22px,4vw,48px) clamp(28px,4.5vw,56px)}
-.logo-row img{height:26px;width:auto;filter:brightness(0) invert(1);opacity:.62}
+.logo-row img{width:auto;filter:brightness(0) invert(1);opacity:.6}
+.logo-row img.keep{filter:none}
 .logo-row .wm{font-weight:800;font-size:21px;letter-spacing:-.03em;color:#fff;opacity:.62;white-space:nowrap}
 
 /* work */
@@ -151,7 +152,7 @@ h1{font-size:clamp(40px,6.4vw,78px);line-height:1.02;letter-spacing:-.035em;font
 
 /* about */
 .about{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
-.about img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px;border:1px solid var(--line)}
+.about img{width:100%;height:auto;aspect-ratio:699/934;object-fit:cover;border-radius:20px;border:1px solid var(--line);align-self:center}
 .about p{color:var(--mute);font-size:17px;max-width:56ch}
 .about p b{color:var(--ink);font-weight:600}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;margin:26px 0 0;padding:0;list-style:none;font-size:15px}
@@ -236,19 +237,19 @@ footer a:hover{color:var(--ink)}
 
 <section class="logos">
   <div class="wrap">
-    <p>Product teams I have made videos for</p>
+    <p>Product teams I&rsquo;ve worked with</p>
     <div class="logo-row">
-      <span class="wm">GetResponse</span>
-      <img src="/assets/logo-appfire.png" alt="Appfire" width="117" height="31">
-      <img src="/assets/logo-chattermill.avif" alt="Chattermill" width="204" height="30">
-      <img src="/assets/logo-remerge.png" alt="Remerge" width="116" height="31">
-      <img src="/assets/logo-napoleoncat.png" alt="NapoleonCat" width="143" height="30">
-      <span class="wm">Trans.eu</span>
-      <img src="/assets/logo-openloyalty.avif" alt="Open Loyalty" width="195" height="31">
-      <span class="wm">Coursedog</span>
-      <span class="wm">Dripify</span>
-      <span class="wm">efitness</span>
-      <span class="wm">Allcon</span>
+      <img src="/assets/logos/getresponse.svg" alt="GetResponse" style="height:22px" class="keep">
+      <img src="/assets/logos/appfire.png" alt="Appfire" style="height:30px">
+      <img src="/assets/logos/chattermill.svg" alt="Chattermill" style="height:23px">
+      <img src="/assets/logos/remerge.svg" alt="Remerge" style="height:30px">
+      <img src="/assets/logos/napoleoncat.png" alt="NapoleonCat" style="height:28px">
+      <img src="/assets/logos/cargoon.svg" alt="CargoON by Trans.eu" style="height:38px">
+      <img src="/assets/logos/openloyalty.avif" alt="Open Loyalty" style="height:28px">
+      <img src="/assets/logos/coursedog.svg" alt="Coursedog" style="height:27px">
+      <img src="/assets/logos/dripify.svg" alt="Dripify" style="height:30px">
+      <img src="/assets/logos/efitness.svg" alt="eFitness" style="height:29px">
+      <img src="/assets/logos/allcon.svg" alt="Allcon" style="height:26px">
     </div>
   </div>
 </section>
@@ -291,10 +292,10 @@ footer a:hover{color:var(--ink)}
       <p>For the last years I was the motion designer at <b>GetResponse</b>, making the feature launch, product update and campaign videos. Before that and alongside it, teams at <b>Appfire, Chattermill, NapoleonCat, Remerge</b> and others trusted me with their product stories.</p>
       <p>Now I&rsquo;m looking for my next team: motion design, product video or video lead roles, in house or remote.</p>
       <ul class="facts">
-        <li><span>Tools</span>After Effects, Screen Studio, ElevenLabs, Seedance, Claude, ChatGPT</li>
+        <li><span>Tools</span>Adobe After Effects, Premiere Pro, Photoshop, Illustrator, Screen Studio, Claude</li>
         <li><span>Languages</span>Polish, English</li>
         <li><span>Based in</span>Poland, works remote</li>
-        <li><span>Available</span>From the end of my notice period</li>
+        <li><span>Available</span>Now</li>
       </ul>
     </div>
   </div>
