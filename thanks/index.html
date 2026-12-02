@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta http-equiv="refresh" content="4;url=/downloads/">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>You're in! Check your inbox | imstruzik.com</title>
@@ -44,21 +45,11 @@
   <div class="glow" aria-hidden="true"></div>
   <div class="in">
     <img class="ph" src="/assets/portrait-marcin.webp" width="96" height="96" alt="Marcin Struzik">
-    <h1>High five,<br><em>you&rsquo;re in!</em></h1>
-    <p class="one" id="one">Open my welcome email and the whole free library is yours.</p>
-    <p class="small">Not there in a minute? Peek in <b>Spam</b> or <b>Promotions</b>.<br>It comes from Substack.</p>
+    <h1>Thanks for<br><em>stopping by.</em></h1>
+    <p class="one" id="one">There is no mailing list. The free library needs no signup, just grab what you need.</p>
     <p class="play">While you wait: escape the office in <a href="/play/">Friday 17:42</a>, a 2-minute game.</p>
-    <a class="home" id="back" href="/">&larr; Back to imstruzik.com</a>
+    <a class="home" id="back" href="/downloads/">Go to Free downloads &rarr;</a>
   </div>
 </main>
-<script>
-  /* Kept for old links: signups now finish on Substack, whose welcome email links to /downloads/?unlocked=1. */
-  (function(){
-    var GIFTS = {prompts:'AI Video Script Prompt Pack', stack:'My AI Stack cheat sheet', checklist:'Before You Hit Publish checklist'};
-    var g; try{ g = GIFTS[localStorage.getItem('imstruzik-gift')]; }catch(e){}
-    if(g) document.getElementById('one').innerHTML = 'Open my welcome email and your ' + g + ' is yours, plus the whole free library.';
-    if(/[?&]from=downloads/.test(location.search)){ var b = document.getElementById('back'); b.href = '/downloads/'; b.innerHTML = '&larr; Back to Free downloads'; }
-  })();
-</script>
 </body>
 </html>
