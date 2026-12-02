@@ -270,21 +270,6 @@ a.bc:hover{border-color:var(--ink)}
     <div class="recs" id="recs-list"></div>
   </section>
 
-  <section class="sec wrap" id="ai">
-    <div class="ai rv">
-      <div>
-        <span class="k">AI fluent</span>
-        <p class="num">10<span>&times;</span>4</p>
-        <p class="sub">10 languages &times; 4 formats, in 1 day.</p>
-      </div>
-      <div>
-        <h3>Feature launch tomorrow and someone forgot the video?</h3>
-        <p>I&rsquo;m the person for special missions like that. AI takes the volume: translations, voiceovers, resizes, variants. I keep every cut on brand and on time.</p>
-        <div class="grid40" id="g40" aria-hidden="true"></div>
-        <p class="done">40 of 40 exports done</p>
-      </div>
-    </div>
-  </section>
 
   <section class="sec wrap" id="built">
     <div class="sh rv"><h2>Things I built<sup>3</sup></h2><p style="color:var(--ink);font-size:20px;letter-spacing:-.01em">Not only videos. With AI coding tools I design and ship working products, end to end.</p></div>
@@ -370,7 +355,6 @@ const tileH=([id,t,tag])=>`<div class="tile" role="button" tabindex="0" aria-lab
 const top=['Dh-i37iUYkI','ogk_iq_8Jx8'];
 document.getElementById('grid-top').innerHTML=top.map(id=>tileH(work.find(w=>w[0]===id))).join('');
 document.getElementById('grid').innerHTML=work.filter(w=>!top.includes(w[0])).map(tileH).join('');
-document.getElementById('g40').innerHTML=Array.from({length:40},(_,k)=>`<i style="--d:${k*0.05}s"></i>`).join('');
 document.getElementById('recs-list').innerHTML=recs.map(([img,n,c,li,q,big])=>`<figure class="rec rv${big?' big':''}"><blockquote>&ldquo;${esc(q)}&rdquo;</blockquote><figcaption><a href="${li}" target="_blank" rel="noopener"><img src="/assets/person-${img}.webp" alt="" width="44" height="44" loading="lazy"><span><b>${esc(n)}</b><span>${esc(c||'Recommendation on LinkedIn')}</span></span></a></figcaption></figure>`).join('');
 const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>10),{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
