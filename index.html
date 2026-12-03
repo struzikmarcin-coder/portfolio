@@ -254,9 +254,7 @@ a.bc:hover{border-color:var(--ink)}
       <div><b>10&times;4</b><span>language &times; format versions in a day</span></div>
       <div><b>Now</b><span>available, in-house or remote</span></div>
     </div>
-    <p class="marq-l" id="teams">Product teams I&rsquo;ve worked with</p>
   </div>
-  <div class="marq"><div class="logos" id="logos"><a href="https://www.getresponse.com" target="_blank" rel="noopener" title="GetResponse"><img src="/assets/logos/getresponse.svg" alt="GetResponse" style="height:22px" class="keep"></a><a href="https://appfire.com" target="_blank" rel="noopener" title="Appfire"><img src="/assets/logos/appfire.png" alt="Appfire" style="height:30px"></a><a href="https://chattermill.com" target="_blank" rel="noopener" title="Chattermill"><img src="/assets/logos/chattermill.svg" alt="Chattermill" style="height:23px"></a><a href="https://www.remerge.io" target="_blank" rel="noopener" title="Remerge"><img src="/assets/logos/remerge.svg" alt="Remerge" style="height:30px"></a><a href="https://napoleoncat.com" target="_blank" rel="noopener" title="NapoleonCat"><img src="/assets/logos/napoleoncat.png" alt="NapoleonCat" style="height:28px"></a><a href="https://cargoon.eu" target="_blank" rel="noopener" title="CargoON by Trans.eu"><img src="/assets/logos/cargoon.svg" alt="CargoON by Trans.eu" style="height:38px"></a><a href="https://www.openloyalty.io" target="_blank" rel="noopener" title="Open Loyalty"><img src="/assets/logos/openloyalty.avif" alt="Open Loyalty" style="height:28px"></a><a href="https://www.coursedog.com" target="_blank" rel="noopener" title="Coursedog"><img src="/assets/logos/coursedog.svg" alt="Coursedog" style="height:27px"></a><a href="https://dripify.com" target="_blank" rel="noopener" title="Dripify"><img src="/assets/logos/dripify.svg" alt="Dripify" style="height:30px"></a><a href="https://efitness.pl" target="_blank" rel="noopener" title="eFitness"><img src="/assets/logos/efitness.svg" alt="eFitness" style="height:29px"></a><a href="https://www.allcon.pl" target="_blank" rel="noopener" title="Allcon"><img src="/assets/logos/allcon.svg" alt="Allcon" style="height:26px"></a><div class="more">and more</div></div></div>
 
   <section class="sec wrap" id="work">
     <div class="sh rv"><h2>Selected work<sup>12</sup></h2><p>Feature launches, product updates and campaigns. Each one scripted, edited and animated by me. Click to play.</p></div>
@@ -350,7 +348,6 @@ const recs=[
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const IMG=p=>p;
-const lg=document.getElementById('logos');lg.innerHTML+=lg.innerHTML;
 const tileH=([id,t,tag])=>`<div class="tile" role="button" tabindex="0" aria-label="Play video: ${esc(t)}" data-play="${id}" data-title="${esc(t)}"><div class="t"><img src="/assets/yt/${id}.webp" alt="${esc(t)}" loading="lazy" width="1280" height="720"></div><div class="cap"><b>${esc(t)}</b><span>${esc(tag)}</span></div></div>`;
 const top=['Dh-i37iUYkI','ogk_iq_8Jx8'];
 document.getElementById('grid-top').innerHTML=top.map(id=>tileH(work.find(w=>w[0]===id))).join('');
