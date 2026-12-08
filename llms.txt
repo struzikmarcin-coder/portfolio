@@ -1,12 +1,16 @@
 # imstruzik.com
 
-> Marcin Struzik is an AI motion designer, with 15+ years in SaaS product
-> marketing video and 2,000+ videos made. He covers scripting, video editing, motion design
-> and UI animation, and writes The AI Cut: practical notes on what AI does well in a real
-> video workflow and what stays human. The site is for people who make product and marketing
-> videos and want to use AI without losing the craft.
+> Marcin Struzik is a motion designer and product video lead in Poland, with 15+ years in
+> SaaS product marketing video and 2,000+ product videos shipped. He covers scripting, editing,
+> motion design and UI animation, works AI-native, and is open to new roles (in-house or remote).
+> The site holds his selected work, recommendations from colleagues, tools he built, and
+> The AI Cut: practical notes on using AI in a real video workflow without losing the craft.
 
-Last updated: 2026-10-28. Instagram: https://www.instagram.com/imstruzik/
+Last updated: 2026-12-08. Instagram: https://www.instagram.com/imstruzik/
+
+## Home
+
+https://imstruzik.com/: selected work, recommendations and tools built by Marcin.
 
 ## The AI Cut
 
@@ -23,7 +27,7 @@ https://imstruzik.com/downloads/: Email Blur, a browser extension Marcin built t
 
 ## Contact
 
-- Email: hello@imstruzik.com
+- Open to new roles. Email: hello@imstruzik.com
 - LinkedIn: https://www.linkedin.com/in/imstruzik/
 
 ## What I use
