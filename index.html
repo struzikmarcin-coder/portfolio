@@ -50,6 +50,13 @@ a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 h1,h2,h3,p,figure,blockquote{margin:0}
 .wrap{max-width:1360px;margin:0 auto;padding:0 max(3.2vw,16px)}
+.ow{background:#f4f5f6;color:#08090a;font-size:14px;font-weight:600;letter-spacing:-.01em}
+.ow .wrap{display:flex;align-items:center;justify-content:center;gap:10px 18px;flex-wrap:wrap;min-height:44px;padding-top:8px;padding-bottom:8px;text-align:center}
+.ow i{width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.2);flex:none}
+.ow .t{display:inline-flex;align-items:center;gap:10px}
+.ow .m{font-weight:500;color:#3d4249}
+.ow .m .sh{display:none}.ow a{display:inline-flex;align-items:center;gap:6px;border-bottom:1.5px solid #08090a;line-height:1.2}
+@media(max-width:620px){.ow .m .lg{display:none}.ow .m .sh{display:inline}.ow{font-size:13px}.ow .wrap{gap:4px 16px;padding-top:7px;padding-bottom:8px}.ow .m{order:3;flex-basis:100%;font-size:12.5px}}
 .nav{position:sticky;top:0;z-index:30;background:rgba(8,9,10,.78);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
 .nav.s{border-bottom-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
@@ -57,7 +64,18 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .links{display:flex;gap:26px;font-size:15px;color:var(--mute)}
 .links a:hover{color:var(--ink)}
 .pill-btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .2s}
+.pill-btn{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,background-color .25s,color .25s,border-color .25s}
 .pill-btn:hover{transform:translateY(-2px)}
+.pb-k:hover{box-shadow:0 8px 24px -8px rgba(255,255,255,.35)}
+.pb-o:hover{background:var(--ink);color:var(--k)}
+.pb-w:hover{box-shadow:0 8px 24px -8px rgba(255,255,255,.35)}
+.pill-btn:active{transform:translateY(0) scale(.98)}
+.pb-k .ar{transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.pb-k:hover .ar{transform:translateY(2px)}
+.links a{transition:color .2s}
+.ow a{transition:opacity .2s}
+.ow a:hover{opacity:.7}
+@media(prefers-reduced-motion:reduce){.pill-btn,.pb-k .ar{transition:none}.pill-btn:hover,.pb-k:hover .ar{transform:none}}
 .pb-k{background:var(--ink);color:var(--k)}
 .pb-o{border:1.5px solid var(--ink)}
 .pb-k .ar{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--k);color:var(--ink);font-size:13px;margin-right:-8px}
@@ -93,12 +111,12 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .chip{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--ink);color:var(--k);padding:4px 9px;border-radius:999px;vertical-align:2px;margin-left:4px}
 .ctas{display:flex;gap:10px;flex-wrap:wrap}
 
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .facts div{padding:26px 22px 24px 0}
 .facts div+div{padding-left:22px;border-left:1px solid var(--line)}
 .facts b{display:block;font-size:clamp(30px,3.4vw,48px);font-weight:600;letter-spacing:-.04em;line-height:1}
 .facts span{display:block;color:var(--mute);font-size:15px;margin-top:8px}
-@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0;padding-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){grid-column:1/-1;border-left:0;padding-left:0;border-top:1px solid var(--line)}}
 
 .marq{overflow:hidden;padding:34px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marq-l{font-size:14px;color:var(--mute);text-align:center;margin:clamp(40px,5vw,64px) 0 0}
@@ -230,6 +248,7 @@ a.bc:hover{border-color:var(--ink)}
 </style>
 </head>
 <body>
+<div class="ow" role="region" aria-label="Availability"><div class="wrap"><span class="t"><i aria-hidden="true"></i>Open to work</span><span class="m"><span class="lg">Motion Designer &middot; Product Video Lead &middot; Poland, remote or in-house</span><span class="sh">Motion Designer &middot; Product Video Lead &middot; Poland</span></span><a href="mailto:hello@imstruzik.com?subject=Role%20for%20Marcin">Email me <span aria-hidden="true">&rarr;</span></a></div></div>
 <header class="nav" id="nav"><div class="wrap">
   <a class="logo" href="#top">Marcin Struzik</a>
   <nav class="links"><a href="#work">Work</a><a href="#built">Built</a><a href="#recs">Recommendations</a><a href="#about">About</a></nav>
@@ -239,11 +258,10 @@ a.bc:hover{border-color:var(--ink)}
 <main id="top">
   <section class="hero wrap">
     <div class="fly" id="fly" aria-hidden="true"></div>
-    <p class="status"><i></i>Available now, in-house or remote</p>
-    <h1><span class="g">I turn</span> <span class="inl me"><img src="/assets/portrait-marcin.webp" alt=""></span> <span class="g">complex software into</span> videos people&nbsp;finish.</h1>
+    <h1><span class="g">I turn complex software into</span> videos people&nbsp;finish.</h1>
     <div class="hero-b">
       <p class="who"><b>Motion designer, product video</b> <span class="chip">AI-native</span><br>15+ years making SaaS products look as good as they work. Script, edit, motion, UI animation.</p>
-      <div class="ctas"><a class="pill-btn pb-k" href="#work">See my work <span class="ar">&darr;</span></a><a class="pill-btn pb-o" href="#contact">Hire me</a></div>
+      <div class="ctas"><a class="pill-btn pb-k" href="#work">See my work <span class="ar">&darr;</span></a><a class="pill-btn pb-o" href="https://www.linkedin.com/in/imstruzik/" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
   </section>
 
@@ -251,7 +269,6 @@ a.bc:hover{border-color:var(--ink)}
     <div class="facts rv">
       <div><b>15+ yrs</b><span>in SaaS</span></div>
       <div><b>2,000+</b><span>product videos shipped</span></div>
-      <div><b>10&times;4</b><span>language &times; format versions in a day</span></div>
       <div><b>Now</b><span>available, in-house or remote</span></div>
     </div>
   </div>
@@ -274,7 +291,7 @@ a.bc:hover{border-color:var(--ink)}
     <div class="built">
       <a class="bc rv" href="/play/"><span class="n">01</span><div class="m"><img src="/assets/built/friday-1742.webp" alt="Friday 17:42 game" width="1280" height="720"></div><div><span class="tag">Browser game</span><h3>Friday 17:42</h3><p>A 2D office platformer: 6 levels, a leaderboard, corporate enemies and me as the hero.</p><span class="go">Play it &rarr;</span></div></a>
       <a class="bc rv" href="/downloads/"><span class="n">02</span><div class="m"><img src="/assets/library/email-blur-card.webp" alt="Email Blur extension" width="1080" height="740"></div><div><span class="tag">Chrome extension</span><h3>Email Blur</h3><p>Blurs email addresses while you record your screen, so demos never leak customer data.</p><span class="go">Get it free &rarr;</span></div></a>
-      <div class="bc rv"><span class="n">03</span><div class="m"><img src="/assets/built/brand-library.webp" alt="Mockup of a searchable brand video library" width="1280" height="720"></div><div><span class="tag">Web app</span><h3>Brand video library</h3><p>A searchable library for brand videos, built with AI coding tools: filter by campaign, format and language, preview in the page and download the version you need.</p></div></div>
+      <div class="bc rv"><span class="n">03</span><div class="m"><img src="/assets/built/brand-library.webp" alt="Searchable brand video library with filters and previews (names and visuals anonymised)" width="1280" height="720"></div><div><span class="tag">Web app</span><h3>Brand video library</h3><p>A searchable library for brand videos, built with AI coding tools: filter by campaign, format and language, preview in the page and download the version you need.</p></div></div>
     </div>
   </section>
 
@@ -310,7 +327,7 @@ a.bc:hover{border-color:var(--ink)}
 <footer class="contact" id="contact"><div class="wrap">
   <p class="k">Hiring for motion or product video? Let&rsquo;s talk. I reply within a day.</p>
   <a class="mail" href="mailto:hello@imstruzik.com">hello@imstruzik.com <span>&#8599;</span></a>
-  <div class="ctas"><a class="pill-btn pb-w" href="mailto:hello@imstruzik.com">Email me</a><a class="pill-btn pb-o" href="https://www.linkedin.com/in/imstruzik/" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="ctas"><a class="pill-btn pb-w" href="mailto:hello@imstruzik.com?subject=Role%20for%20Marcin">Email me</a><a class="pill-btn pb-o" href="https://www.linkedin.com/in/imstruzik/" target="_blank" rel="noopener">LinkedIn</a></div>
   <div class="foot"><span>&copy; 2026 Marcin Struzik</span><nav><a href="/notes/">The AI Cut</a><a href="/downloads/">Free library</a><a href="/uses/">What I use</a><a href="/privacy/">Privacy</a></nav></div>
 </div></footer>
 
