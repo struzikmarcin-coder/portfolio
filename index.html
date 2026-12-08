@@ -64,7 +64,18 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .links{display:flex;gap:26px;font-size:15px;color:var(--mute)}
 .links a:hover{color:var(--ink)}
 .pill-btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .2s}
+.pill-btn{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,background-color .25s,color .25s,border-color .25s}
 .pill-btn:hover{transform:translateY(-2px)}
+.pb-k:hover{box-shadow:0 8px 24px -8px rgba(255,255,255,.35)}
+.pb-o:hover{background:var(--ink);color:var(--k)}
+.pb-w:hover{box-shadow:0 8px 24px -8px rgba(255,255,255,.35)}
+.pill-btn:active{transform:translateY(0) scale(.98)}
+.pb-k .ar{transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.pb-k:hover .ar{transform:translateY(2px)}
+.links a{transition:color .2s}
+.ow a{transition:opacity .2s}
+.ow a:hover{opacity:.7}
+@media(prefers-reduced-motion:reduce){.pill-btn,.pb-k .ar{transition:none}.pill-btn:hover,.pb-k:hover .ar{transform:none}}
 .pb-k{background:var(--ink);color:var(--k)}
 .pb-o{border:1.5px solid var(--ink)}
 .pb-k .ar{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--k);color:var(--ink);font-size:13px;margin-right:-8px}
@@ -247,7 +258,7 @@ a.bc:hover{border-color:var(--ink)}
 <main id="top">
   <section class="hero wrap">
     <div class="fly" id="fly" aria-hidden="true"></div>
-    <h1><span class="g">I turn</span> <span class="inl me"><img src="/assets/portrait-marcin.webp" alt=""></span> <span class="g">complex software into</span> videos people&nbsp;finish.</h1>
+    <h1><span class="g">I turn complex software into</span> videos people&nbsp;finish.</h1>
     <div class="hero-b">
       <p class="who"><b>Motion designer, product video</b> <span class="chip">AI-native</span><br>15+ years making SaaS products look as good as they work. Script, edit, motion, UI animation.</p>
       <div class="ctas"><a class="pill-btn pb-k" href="#work">See my work <span class="ar">&darr;</span></a><a class="pill-btn pb-o" href="https://www.linkedin.com/in/imstruzik/" target="_blank" rel="noopener">LinkedIn</a></div>
