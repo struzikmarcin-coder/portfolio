@@ -383,12 +383,13 @@ a.bc:hover .go i{background:var(--k);color:var(--ink);transform:translateX(3px)}
 
   <div class="band">
   <section class="sec wrap" id="built">
-    <div class="sh rv"><h2>Things I built<sup>3</sup></h2><p style="color:var(--ink);font-size:20px;letter-spacing:-.01em">Not just good-looking videos. I build the tools that make the work faster, with AI coding tools, end to end.</p></div>
+    <div class="sh rv"><h2>Things I built<sup>4</sup></h2><p style="color:var(--ink);font-size:20px;letter-spacing:-.01em">Not just good-looking videos. I build the tools that make the work faster, with AI coding tools, end to end.</p></div>
     <div class="proof rv"><div><b>~4 h</b><span>of masking saved on every 3-minute video</span></div><div><b>1 library</b><span>for social, PPC and Customer Success</span></div><div><b>0 handoffs</b><span>from idea to working product</span></div></div>
     <div class="built">
       <a class="bc rv" href="#case-email-blur" data-case="email-blur"><span class="n">01</span><div class="m"><img src="/assets/library/email-blur-card.webp" alt="Email Blur extension" width="1080" height="740" loading="lazy" decoding="async"></div><div><span class="tag">Chrome extension</span><h3>Email Blur</h3><p>Blurs email addresses while you record your screen, so demos never leak customer data.</p><span class="go">Read the case study <i>&rarr;</i></span></div></a>
       <a class="bc rv" href="#case-brand-library" data-case="brand-library"><span class="n">02</span><div class="m"><img src="/assets/built/brand-library.webp" alt="Searchable brand video library with filters and previews (names and visuals anonymised)" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Web app</span><h3>Brand video library</h3><p>A searchable library for brand videos, built with AI coding tools: filter by campaign, format and language, preview in the page and download the version you need.</p><span class="go">Read the case study <i>&rarr;</i></span></div></a>
-      <a class="bc rv" href="/play/"><span class="n">03</span><div class="m"><img src="/assets/built/friday-1742.webp" alt="Friday 17:42 game" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Browser game</span><h3>Friday 17:42</h3><p>A 2D office platformer: 6 levels, a leaderboard, corporate enemies and me as the hero.</p><span class="go">Play it <i>&rarr;</i></span></div></a>
+      <a class="bc rv" href="#case-safe-zones" data-case="safe-zones"><span class="n">03</span><div class="m"><img src="/assets/built/safe-zones.webp" alt="Two vertical video frames with platform UI: without safe zones the headline, captions and CTA sit under the UI, with safe zones they stay inside a marked safe area" width="1600" height="900" loading="lazy" decoding="async"></div><div><span class="tag">Claude skill</span><h3>Safe Zone Checker</h3><p>My Claude skill for social video. Reels, TikTok and Shorts safe zones are built in, so captions, CTA and logo always land where the app UI can't cover them.</p><span class="go">See how it works <i>&rarr;</i></span></div></a>
+      <a class="bc rv" href="/play/"><span class="n">04</span><div class="m"><img src="/assets/built/friday-1742.webp" alt="Friday 17:42 game" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Browser game</span><h3>Friday 17:42</h3><p>A 2D office platformer: 6 levels, a leaderboard, corporate enemies and me as the hero.</p><span class="go">Play it <i>&rarr;</i></span></div></a>
     </div>
   </section>
   </div>
@@ -511,6 +512,30 @@ a.bc:hover .go i{background:var(--k);color:var(--ink);transform:translateX(3px)}
    <h3>The result</h3>
    <p>After the demo the reaction was simple: we need this for all design materials, not just video. The security review praised the read-only, no-backend approach.</p>
    <div class="end"><a class="pill-btn pb-k" href="mailto:hello@imstruzik.com?subject=Brand%20video%20library">Ask me about it <span class="ar">&rarr;</span></a><button class="pill-btn pb-o" type="button" data-close>Back to the portfolio</button></div>
+  </article>
+  <article class="case" id="case-safe-zones" data-case="safe-zones">
+   <div class="ey">Case study &middot; Claude skill</div>
+   <h2>Safe zones, checked before every export</h2>
+   <p class="dek">On Reels, TikTok and Shorts the app UI covers about a third of the frame. Put a caption or a CTA in the wrong spot and nobody sees it.</p>
+   <div class="kp"><div><b>3</b><span>platforms merged into one strictest frame</span></div><div><b>4</b><span>formats: 9:16, 4:5, 1:1 and 16:9</span></div><div><b>1</b><span>QA pass before every export</span></div></div>
+
+   <h3>The problem</h3>
+   <p>Every platform overlays its own UI: a top bar, an action rail on the right, the username, the description and an ad button at the bottom. Each one uses different margins, and they change.</p>
+   <figure><img src="/assets/built/safe-zones.webp" alt="The same vertical frame twice. Left: headline under the top bar, captions under the description, CTA under the action rail. Right: everything inside a green safe area" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Same frame, same UI. Left: headline under the top bar (1), captions under the description (2), CTA under the action rail (3).</figcaption></figure>
+
+   <h3>What I built</h3>
+   <p>A skill for Claude, the AI I edit social video with in Remotion. No app and no UI: a set of rules and scripts Claude follows every time we cut a video.</p>
+   <ul>
+    <li><b>Safe area per format.</b> On 9:16 all text stays between 70 and 940 px across and 288 and 1248 px down, built from the strictest edge of Meta, TikTok and YouTube Shorts.</li>
+    <li><b>Layout rules.</b> Where captions start, where callouts sit and which way they grow, so nothing slides under the UI.</li>
+    <li><b>Placement advice.</b> When I plan a video, Claude tells me where the headline, captions, CTA and logo go in each format.</li>
+    <li><b>QA script.</b> Renders the resting frame of every caption page and callout, then flags any pixel outside the safe area and any overlap, with the frame number and coordinates.</li>
+    <li><b>Sources on file.</b> Every number is backed by platform guidelines and gets updated when the apps change their UI.</li>
+   </ul>
+
+   <h3>The result</h3>
+   <p>Captions and CTAs that viewers actually see, on every platform, without checking each export by hand on three phones.</p>
+   <div class="end"><button class="pill-btn pb-o" type="button" data-close>Back to the portfolio</button></div>
   </article>
  </div>
 </div>
