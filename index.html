@@ -304,6 +304,7 @@ a.bc:hover{border-color:var(--ink)}
 .case li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--ok)}
 .case li b{color:var(--ink);font-weight:600}
 .case figure{margin:28px 0}
+.case figure video{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
 .case figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
 .case figcaption{font-size:14px;color:var(--dim);margin-top:10px}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
@@ -383,13 +384,14 @@ a.bc:hover .go i{background:var(--k);color:var(--ink);transform:translateX(3px)}
 
   <div class="band">
   <section class="sec wrap" id="built">
-    <div class="sh rv"><h2>Things I built<sup>4</sup></h2><p style="color:var(--ink);font-size:20px;letter-spacing:-.01em">Not just good-looking videos. I build the tools that make the work faster, with AI coding tools, end to end.</p></div>
+    <div class="sh rv"><h2>Things I built<sup>5</sup></h2><p style="color:var(--ink);font-size:20px;letter-spacing:-.01em">Not just good-looking videos. I build the tools that make the work faster, with AI coding tools, end to end.</p></div>
     <div class="proof rv"><div><b>~4 h</b><span>of masking saved on every 3-minute video</span></div><div><b>1 library</b><span>for social, PPC and Customer Success</span></div><div><b>0 handoffs</b><span>from idea to working product</span></div></div>
     <div class="built">
       <a class="bc rv" href="#case-email-blur" data-case="email-blur"><span class="n">01</span><div class="m"><img src="/assets/library/email-blur-card.webp" alt="Email Blur extension" width="1080" height="740" loading="lazy" decoding="async"></div><div><span class="tag">Chrome extension</span><h3>Email Blur</h3><p>Blurs email addresses while you record your screen, so demos never leak customer data.</p><span class="go">Read the case study <i>&rarr;</i></span></div></a>
       <a class="bc rv" href="#case-brand-library" data-case="brand-library"><span class="n">02</span><div class="m"><img src="/assets/built/brand-library.webp" alt="Searchable brand video library with filters and previews (names and visuals anonymised)" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Web app</span><h3>Brand video library</h3><p>A searchable library for brand videos, built with AI coding tools: filter by campaign, format and language, preview in the page and download the version you need.</p><span class="go">Read the case study <i>&rarr;</i></span></div></a>
       <a class="bc rv" href="#case-safe-zones" data-case="safe-zones"><span class="n">03</span><div class="m"><img src="/assets/built/safe-zones.webp" alt="Two vertical video frames with platform UI: without safe zones the headline, captions and CTA sit under the UI, with safe zones they stay inside a marked safe area" width="1600" height="900" loading="lazy" decoding="async"></div><div><span class="tag">Claude skill</span><h3>Safe Zone Checker</h3><p>My Claude skill for social video. Reels, TikTok and Shorts safe zones are built in, so captions, CTA and logo always land where the app UI can't cover them.</p><span class="go">See how it works <i>&rarr;</i></span></div></a>
-      <a class="bc rv" href="/play/"><span class="n">04</span><div class="m"><img src="/assets/built/friday-1742.webp" alt="Friday 17:42 game" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Browser game</span><h3>Friday 17:42</h3><p>A 2D office platformer: 6 levels, a leaderboard, corporate enemies and me as the hero.</p><span class="go">Play it <i>&rarr;</i></span></div></a>
+      <a class="bc rv" href="#case-hook-variants" data-case="hook-variants"><span class="n">04</span><div class="m"><img src="/assets/built/hook-variants.webp?v=2" alt="Three vertical videos with different openings, a question, a big number and a before and after, all connected to one shared edit timeline" width="1600" height="900" loading="lazy" decoding="async"></div><div><span class="tag">Claude skill</span><h3>Hook variants</h3><p>One edit, several openings. I test hooks instead of guessing.</p><span class="go">See how it works <i>&rarr;</i></span></div></a>
+      <a class="bc rv" href="/play/"><span class="n">05</span><div class="m"><img src="/assets/built/friday-1742.webp" alt="Friday 17:42 game" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Browser game</span><h3>Friday 17:42</h3><p>A 2D office platformer: 6 levels, a leaderboard, corporate enemies and me as the hero.</p><span class="go">Play it <i>&rarr;</i></span></div></a>
     </div>
   </section>
   </div>
@@ -537,6 +539,21 @@ a.bc:hover .go i{background:var(--k);color:var(--ink);transform:translateX(3px)}
    <p>Captions and CTAs that viewers actually see, on every platform, without checking each export by hand on three phones.</p>
    <div class="end"><button class="pill-btn pb-o" type="button" data-close>Back to the portfolio</button></div>
   </article>
+  <article class="case" id="case-hook-variants" data-case="hook-variants">
+   <div class="ey">Case study &middot; Claude skill</div>
+   <h2>One edit, several openings</h2>
+   <p class="dek">The first 3 seconds decide if anyone watches the rest. So I test hooks instead of guessing.</p>
+
+   <figure><video src="/assets/built/hook-variants.mp4?v=2" poster="/assets/built/hook-variants.webp?v=2" width="1280" height="720" muted loop playsinline preload="none" aria-label="Three vertical videos play different openings, then switch to the same shared edit"></video><figcaption>Three openings: a question, a big number, a before and after. Everything after 3 seconds is the same edit.</figcaption></figure>
+
+   <h3>How it works</h3>
+   <ul>
+    <li><b>One shared timeline.</b> Cuts, captions and audio are edited once. Only the on-screen opening changes.</li>
+    <li><b>Variants rendered in Remotion.</b> The shared part renders once, each variant only re-renders its opening. About 2 minutes per extra version instead of 20.</li>
+    <li><b>Picked on retention.</b> All versions go out, and the one people keep watching past 3 seconds wins.</li>
+   </ul>
+   <div class="end"><button class="pill-btn pb-o" type="button" data-close>Back to the portfolio</button></div>
+  </article>
  </div>
 </div>
 
@@ -593,7 +610,7 @@ document.getElementById('lb-x').onclick=close;
 {
 const cs=document.getElementById('cs'),sh=document.getElementById('cs-sheet');let lastFocus=null;
 const openCase=(id,push)=>{const a=document.getElementById('case-'+id);if(!a)return;
- document.querySelectorAll('.case').forEach(c=>c.classList.toggle('on',c===a));lastFocus=document.activeElement;
+ document.querySelectorAll('.case').forEach(c=>c.classList.toggle('on',c===a));a.querySelectorAll('video').forEach(v=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(()=>{})});lastFocus=document.activeElement;
  cs.classList.add('on');document.documentElement.classList.add('cs-open');sh.scrollTop=0;
  if(push)history.pushState({cs:id},'','#case-'+id);document.getElementById('cs-x').focus({preventScroll:true});
  if(window.umami)umami.track('case-study',{id})};
