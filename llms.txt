@@ -3,14 +3,24 @@
 > Marcin Struzik is a motion designer and product video lead in Poland, with 15+ years in
 > SaaS product marketing video and 2,000+ product videos shipped. He covers scripting, editing,
 > motion design and UI animation, works AI-native, and is open to new roles (in-house or remote).
-> The site holds his selected work, recommendations from colleagues, tools he built, and
+> The site holds his selected work, a video CV, recommendations from colleagues, case studies of tools he built, and
 > The AI Cut: practical notes on using AI in a real video workflow without losing the craft.
 
-Last updated: 2026-12-08. Instagram: https://www.instagram.com/imstruzik/
+Last updated: 2026-12-09. Instagram: https://www.instagram.com/imstruzik/
 
 ## Home
 
-https://imstruzik.com/: selected work, recommendations and tools built by Marcin.
+https://imstruzik.com/: selected work (12 product videos: brand films, feature launches, UI animation, live action), recommendations and tools built by Marcin.
+
+## Video CV
+
+https://imstruzik.com/cv/: Marcin's CV laid out like a video watch page. Roles: Senior Motion Designer (2019 to 2026), Video Manager (2015 to 2019), Video Editor (2011 to 2015) at a SaaS company, plus freelance motion design and lecturing video marketing at WSB University (2015 to 2018). Tools: After Effects, Premiere Pro, Figma, Remotion, Claude Code, ElevenLabs, Screen Studio. Seven recommendations from colleagues.
+
+## Case studies: tools Marcin built
+
+- [Email Blur](https://imstruzik.com/#case-email-blur): a browser extension that blurs every email address on screen before recording a product demo. Before: about 40 shots with an email per 3-minute video, about 6 minutes of manual masking each, about 4 hours per video. After: one click, zero masking. Runs locally, no data sent.
+- [Brand video library](https://imstruzik.com/#case-brand-library): a searchable library built with AI coding tools on top of Dropbox, for a team shipping up to 10 videos a day, so social, PPC and Customer Success find the latest version in every format (9:16, 4:5, 16:9) without digging through Jira, Trello or Asana. Static site, read-only access, no backend; built as an alternative to paid brand asset platforms.
+- [Friday 17:42](https://imstruzik.com/play/): a 2D office platformer game, 6 levels.
 
 ## The AI Cut
 
@@ -28,9 +38,8 @@ https://imstruzik.com/downloads/: Email Blur, a browser extension Marcin built t
 ## Contact
 
 - Open to new roles. Email: hello@imstruzik.com
-- LinkedIn: https://www.linkedin.com/in/imstruzik/
+- LinkedIn: https://www.linkedin.com/in/stroozik/
 
 ## What I use
 
-https://imstruzik.com/cv/: Marcin's video CV: roles from Video Editor (2011) to Senior Motion Designer, skills and recommendations, laid out like a video watch page.
 https://imstruzik.com/uses/: the tools Marcin uses and recommends for video work, with affiliate links marked.
