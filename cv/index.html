@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video CV: Marcin Struzik, Senior Motion Designer</title>
+<meta name="description" content="Video CV of Marcin Struzik, Senior Motion Designer with 15+ years in SaaS and 2,000+ product videos. Roles, skills and recommendations, laid out like a video page.">
+<link rel="canonical" href="https://imstruzik.com/cv/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f0f0f">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://imstruzik.com/cv/">
+<meta property="og:title" content="Video CV: Marcin Struzik">
+<meta property="og:description" content="Senior Motion Designer, 15+ years in SaaS. The CV, laid out like a video page.">
+<meta property="og:image" content="https://imstruzik.com/og.jpg?v=8">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script src="/assets/analytics.js"></script>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+/* VOICE familiar and friendly: everyone knows how to read a video page, so the CV reads itself
+   IDEA a CV as a video watch page: player = intro, chapters = jobs, description = summary, comments = recommendations, up next = projects
+   PICTURE the player with chaptered progress bar, playing a kinetic CV
+   COLOUR dark video-app greys #0f0f0f / #272727, white ink, one green accent for "open to work"
+   TYPE Archivo 400-800; LAYOUT watch page: main column + up-next rail, stacked on phones */
+:root{color-scheme:dark;--bg:#0f0f0f;--ink:#f1f1f1;--mute:#aaa;--dim:#717171;--chip:#272727;--chip2:#3a3a3a;--ok:#4ade80}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+h1,h2,h3,p{margin:0}button{font:inherit;color:inherit}
+.note{background:#f4f5f6;color:#08090a;font-size:13px;font-weight:600;text-align:center;padding:7px 16px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);display:grid;grid-template-columns:auto minmax(0,640px) auto;justify-content:space-between;align-items:center;gap:20px;height:60px;padding:0 24px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:-.03em;font-size:19px}
+.logo i{width:30px;height:21px;border-radius:6px;background:var(--ok);display:grid;place-items:center}
+.logo i::after{content:"";border-left:8px solid #08090a;border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
+.search{display:flex;height:40px;border:1px solid #303030;border-radius:999px;overflow:hidden;background:#121212}
+.search span{flex:1;display:flex;align-items:center;padding:0 18px;color:var(--ink);font-size:16px;white-space:nowrap;overflow:hidden}
+.search b{width:64px;display:grid;place-items:center;background:#222;border-left:1px solid #303030}
+.bar .av{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:8px 14px;border:1px solid #303030;border-radius:999px;white-space:nowrap}
+.bar .av::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(74,222,128,.2)}
+/* page */
+.page{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:24px;max-width:1720px;margin:0 auto;padding:20px 24px 60px}
+.player{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;container-type:size;cursor:pointer}
+.sc{position:absolute;inset:0;display:none}
+.sc.on{display:grid}
+.bgim{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(2px) brightness(.32);transform:scale(1.06)}
+.sc.on .bgim{animation:kb 9s linear both}
+@keyframes kb{to{transform:scale(1.16)}}
+.fg{position:relative;align-self:center;padding:0 7cqw}
+.kick{font-size:2.4cqw;font-weight:600;color:#ff4e45;margin-bottom:1.6cqh}
+.big{font-size:7.4cqw;font-weight:800;letter-spacing:-.045em;line-height:.95}
+.yrs{font-size:2.6cqw;color:var(--mute);font-weight:600;margin-top:1.6cqh}
+.pts{list-style:none;padding:0;margin:3.6cqh 0 0;display:grid;gap:1.4cqh}
+.pts li{font-size:2.5cqw;font-weight:600;line-height:1.25;padding-left:2.4cqw;position:relative;max-width:70cqw}
+.pts li::before{content:"";position:absolute;left:0;top:.5em;width:1cqw;height:1cqw;border-radius:50%;background:var(--ok)}
+.stat{display:flex;gap:6cqw;margin-top:4cqh}
+.stat b{display:block;font-size:9cqw;font-weight:800;letter-spacing:-.05em;line-height:.9}
+.stat span{font-size:2.2cqw;color:var(--mute);font-weight:600}
+.sc.on .a{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.sc.on .a2{animation-delay:.15s}.sc.on .a3{animation-delay:.3s}.sc.on .a4{animation-delay:.5s}.sc.on .a5{animation-delay:.7s}.sc.on .a6{animation-delay:.9s}
+@keyframes up{from{opacity:0;transform:translateY(4cqh)}}
+.ctrl{position:absolute;left:0;right:0;bottom:0;padding:0 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.75));opacity:1;transition:opacity .3s}
+.prog{position:relative;height:16px;display:flex;align-items:center;gap:3px;cursor:pointer}
+.seg{position:relative;flex:var(--w);height:4px;background:rgba(255,255,255,.3);transition:height .15s}
+.prog:hover .seg{height:7px}
+.seg i{position:absolute;inset:0 auto 0 0;background:#f00;width:0}
+.row{display:flex;align-items:center;gap:14px;height:40px;font-size:14px;font-variant-numeric:tabular-nums}
+.row button{all:unset;cursor:pointer;width:36px;height:36px;display:grid;place-items:center;font-size:16px}
+.row button:focus-visible{outline:2px solid var(--ok);border-radius:6px}
+.row .ch{color:#ddd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .hd{margin-left:auto;font-size:12px;font-weight:700;border:1px solid rgba(255,255,255,.5);border-radius:4px;padding:1px 5px}
+h1{font-size:21px;font-weight:700;line-height:1.3;margin:14px 0 10px;letter-spacing:-.01em}
+.own{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.own img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.own .n b{display:block;font-size:16px}.own .n span{font-size:13px;color:var(--mute)}
+.pill{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 16px;border-radius:999px;background:var(--chip);font-weight:600;font-size:14px;white-space:nowrap;transition:background .2s}
+.pill:hover{background:var(--chip2)}
+.pill.w{background:var(--ink);color:#0f0f0f}.pill.w:hover{background:#d9d9d9}
+.own .sp{flex:1}
+.desc{background:var(--chip);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:15px}
+.desc .meta{font-weight:700;margin-bottom:6px}
+.desc p{max-width:90ch;margin-bottom:10px}
+.tags{color:#3ea6ff;font-weight:500}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:14px}
+.chc{all:unset;cursor:pointer;display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;padding:6px;border-radius:10px;transition:background .2s}
+.chc:hover,.chc.on{background:var(--chip2)}
+.chc img{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.chc b{display:block;font-size:13px;line-height:1.25}.chc span{font-size:12px;color:#3ea6ff}
+.chc:focus-visible{outline:2px solid var(--ok)}
+.roles{margin-top:18px;display:grid;gap:12px}
+.rl{background:var(--chip);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;scroll-margin-top:80px;transition:box-shadow .3s}
+.rl.hi{box-shadow:0 0 0 2px var(--ok)}
+.rl time{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.rl time b{display:block;color:#3ea6ff;font-size:14px}
+.rl h3{font-size:17px}.rl .co{color:var(--mute);font-size:14px;margin-bottom:6px}
+.rl ul{margin:0;padding-left:18px;display:grid;gap:3px;color:#ddd}
+.cm{margin-top:26px}
+.cm h2{font-size:20px;font-weight:700;margin-bottom:18px}
+.c{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;margin-bottom:22px}
+.c img,.c .mono{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.c .mono{display:grid;place-items:center;background:#5c5c5c;font-weight:700}
+.c .h{font-size:13px;font-weight:600}.c .h span{color:var(--dim);font-weight:400;margin-left:6px}
+.c .pin{font-size:12px;color:var(--mute);margin-bottom:2px}
+.c p{margin:3px 0 6px;max-width:90ch}
+.c .act{display:flex;gap:16px;align-items:center;color:var(--mute);font-size:13px}
+.c .act svg{width:16px;height:16px;fill:currentColor}
+.c .heart{display:inline-flex;align-items:center;gap:4px}
+.c .heart img{width:18px;height:18px}
+.more{all:unset;cursor:pointer;color:var(--mute);font-weight:600;font-size:14px}
+.side h3{font-size:16px;margin-bottom:10px}
+.chipsr{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px;padding-bottom:2px}
+.chipsr span{flex:none;padding:6px 12px;border-radius:8px;background:var(--chip);font-size:14px;font-weight:600}
+.chipsr span.on{background:var(--ink);color:#0f0f0f}
+.up{display:grid;grid-template-columns:168px minmax(0,1fr);gap:10px;margin-bottom:10px;padding:4px;border-radius:10px;transition:background .2s}
+.up:hover{background:#1f1f1f}
+.up .th{position:relative}
+.up .th img{width:168px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.up .th em{position:absolute;right:5px;bottom:5px;background:rgba(0,0,0,.85);font-style:normal;font-size:12px;font-weight:600;padding:1px 4px;border-radius:4px}
+.up b{display:block;font-size:14px;line-height:1.3;margin-bottom:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.up span{display:block;font-size:12px;color:var(--mute)}
+.badge{display:inline-block;background:var(--chip);color:var(--ink);font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;margin-top:4px}
+@media(max-width:1100px){.page{grid-template-columns:1fr}.side{order:3}}
+@media(max-width:700px){.bar{grid-template-columns:auto auto;padding:0 12px}.search{display:none}.page{padding:0 0 48px}.player{border-radius:0}.main>*:not(.player){margin-left:12px;margin-right:12px}.side{padding:0 12px}h1{font-size:18px}.rl{grid-template-columns:1fr;gap:4px}.up{grid-template-columns:140px minmax(0,1fr)}.up .th img{width:140px}.big{font-size:9cqw}.pts li{font-size:3.4cqw;max-width:84cqw}.kick,.yrs{font-size:3.4cqw}.own .sp{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+@font-face{font-family:Arc;src:url(/assets/fonts/archivo-latin-1.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Arc;src:url(/assets/fonts/archivo-latin-ext-0.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0100-02BA}
+#stage{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;overflow:hidden;background:#08090a;font-family:Arc,Archivo,sans-serif;color:#f1f1f1}
+#stage .bsc{position:absolute;inset:0;visibility:hidden}
+#stage .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em;margin-bottom:-.08em}
+#stage .w>span{display:inline-block}
+#wall{position:absolute;left:0;top:0;width:2600px;height:992px;transform-origin:0 0}
+#stage .tile{position:absolute;width:420px;height:236px;border-radius:8px;overflow:hidden;background:#111}
+#stage .tile img{width:100%;height:100%;object-fit:cover;display:block}
+#stage .tile u{position:absolute;inset:0;background:#08090a}
+#stage .tile.f{box-shadow:0 0 0 2px #fff}
+#stage .bc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#stage .bh{font-size:132px;font-weight:900;letter-spacing:-.05em;font-stretch:80%;line-height:1;text-shadow:0 10px 60px rgba(0,0,0,.6)}
+#stage .bs{font-size:24px;color:#d6d8db;margin-top:18px;text-shadow:0 2px 20px #000}
+#stage .bk{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#22c55e}
+#stage .lt{position:absolute;left:56px;bottom:84px;display:flex;align-items:stretch;filter:drop-shadow(0 20px 40px rgba(0,0,0,.55))}
+#stage .yb{background:#fff;color:#08090a;display:flex;flex-direction:column;justify-content:center;padding:0 26px;font-weight:900;font-size:44px;font-stretch:80%;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#stage .yb small{font-size:15px;font-weight:600;letter-spacing:0;color:#55595f;font-stretch:100%}
+#stage .pn{background:rgba(10,11,13,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:18px 28px;white-space:nowrap}
+#stage .pn h2{font-size:40px;font-weight:800;letter-spacing:-.03em;margin:6px 0 4px}
+#stage .pn p{font-size:17px;color:#a1a6ad;margin:0}
+#stage .chips{position:absolute;left:56px;top:52px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+#stage .chip{display:flex;gap:10px;align-items:center;background:rgba(10,11,13,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:11px 16px;border-radius:999px;font-size:17px;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+#stage .chip b{width:7px;height:7px;border-radius:50%;background:#22c55e}
+#stage .cnt{position:absolute;right:56px;top:48px;text-align:right;font-weight:900;font-size:64px;font-stretch:75%;text-shadow:0 4px 30px #000;font-variant-numeric:tabular-nums}
+#stage .cnt small{display:block;font-size:14px;font-weight:600;color:#c9ccd0;letter-spacing:.18em;font-stretch:100%}
+#stage .vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(8,9,10,0) 45%,rgba(8,9,10,.75) 100%)}
+.player.idle .ctrl{opacity:0}.player.idle{cursor:none}
+#stage .tile iframe{position:absolute;left:50%;top:50%;width:1142px;height:642px;border:0;pointer-events:none;transform:translate(-50%,-50%) scale(.46);transform-origin:50% 50%}
+#stage .tile .cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s}
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="logo" href="https://imstruzik.com/"><i></i>imstruzik</a>
+  <div class="search"><span>senior motion designer saas product video remote</span><b>⌕</b></div>
+  <span class="av">Open to new roles</span>
+</header>
+
+<div class="page">
+ <main class="main">
+  <div class="player" id="pl" role="region" aria-label="Video CV">
+    <div id="scenes"></div>
+    <div class="ctrl"><div class="prog" id="prog"></div>
+      <div class="row"><button id="pp" aria-label="Pause">❚❚</button><span id="tc">0:00 / 1:00</span><span class="ch" id="chn">· Intro</span><span class="hd">HD</span></div>
+    </div>
+  </div>
+  <h1>Marcin Struzik: Senior Motion Designer | 15+ years in SaaS (full CV)</h1>
+  <div class="own">
+    <img src="img/portrait-marcin.webp" alt="Marcin Struzik">
+    <div class="n"><b>Marcin Struzik</b><span>2,000+ videos · Gdańsk, Poland · remote</span></div>
+    <a class="pill w" href="https://www.linkedin.com/in/stroozik/" target="_blank" rel="noopener">Hire me</a>
+    <span class="sp"></span>
+    <span class="pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2 10h4v11H2zm6 11h9.2a2 2 0 0 0 2-1.6l1.6-7A2 2 0 0 0 18.8 10H14l.8-4.2A1.6 1.6 0 0 0 12 4.6L8 10z"/></svg>7 recommendations</span>
+    <a class="pill" href="https://imstruzik.com/#work">Portfolio ↗</a>
+  </div>
+
+  <div class="desc">
+    <div class="meta">15+ years in SaaS · 3 roles at one company · open to new roles</div>
+    <p>Senior motion designer with 15+ years in SaaS. I make product videos that explain complex software clearly: feature launches, UI animation, onboarding, tutorials and performance ads, end to end from concept and script to animation, edit, sound and delivery.</p>
+    <p>After Effects is my core tool, used professionally for 15 years, next to Premiere Pro, Figma, Illustrator and Photoshop. In the last years I extended that craft with AI and code: Remotion templates, automated rendering in Claude Code and localized versions with ElevenLabs. My team adopted these workflows.</p>
+    <p class="tags">#AfterEffects #UIAnimation #ProductMarketing #Remotion #ClaudeCode #ElevenLabs #Figma #Lottie</p>
+    <div class="chs" id="chs"></div>
+  </div>
+
+  <div class="roles" id="roles"></div>
+
+  <section class="cm"><h2>7 Comments</h2><div id="cms"></div></section>
+ </main>
+
+ <aside class="side">
+  <div class="chipsr"><span class="on">All</span><span>Product videos</span><span>Built by Marcin</span><span>Tools</span></div>
+  <div id="up"></div>
+ </aside>
+</div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CH=[
+ {t:'Intro',d:5.5,id:'intro',img:'TIOqaUY11Ak',k:'Video CV',h:'Marcin Struzik',y:'Senior Motion Designer · Gdańsk, remote',stat:[['15+','years in SaaS'],['2,000+','product videos']]},
+ {t:'Senior Motion Designer',d:8,id:'senior',from:2019,to:2026,fc:[1,1],chips:['Product and UI animation for launches','Performance ads in every format','Clear visual stories for US, EMEA, Asia'],img:'Dh-i37iUYkI',k:'Chapter 1 · GetResponse',h:'Senior Motion Designer',y:'May 2019 to 2026 · remote',p:['Product and UI animation for launches, explainers, demos','Performance ads for YouTube, Facebook, Instagram in every format','Clear visual stories for US, EMEA and Asia'],co:'GetResponse · remote',b:['Product and UI animation for feature launches, announcements, explainers and demos','Video for product marketing and user education: onboarding, tutorials, webinars, case studies','Performance video ads for YouTube, Facebook and Instagram in every format and aspect ratio','Turned complex product functionality into clear visual stories for US, EMEA and Asia','150+ production tasks completed in the 2025 review period']},
+ {t:'AI and code-based video',d:7,id:'ai',from:2023,to:'now',fc:[3,2],chips:['Code-based video templates','Localized versions in hours','AI workflows my team adopted'],img:'BUV6CTh2wVU',k:'Chapter 2 · since 2023',h:'AI-native, craft first',y:'Remotion · Claude Code · ElevenLabs · Screen Studio',p:['Code-based video templates and automated rendering','Localized versions in hours with ElevenLabs','AI workflows the rest of the team adopted'],co:'GetResponse and own projects',b:['Introduced AI-based production workflows that other team members adopted','Built code-based video templates and automated rendering with Remotion and Claude Code','Set up video localization with ElevenLabs','Introduced Screen Studio to other teams for product tutorials and training videos']},
+ {t:'Video Manager',d:7,id:'mgr',from:2015,to:2019,fc:[4,1],chips:['Video strategy for global markets','Grew a top YouTube channel in its niche','Live streams, events, VO artists'],img:'iojlGiU4ACE',k:'Chapter 3 · GetResponse',h:'Video Manager',y:'Mar 2015 to Apr 2019 · Gdańsk',p:['Built and ran the video strategy for global markets','Helped build one of the best-known YouTube channels in email marketing','Live streams, events, animators, VO artists, filmmakers'],co:'GetResponse · Gdańsk',b:['Built and ran the video strategy for GetResponse products in global markets','Took projects from concept to publication: product marketing, user education, product communication','Produced live streams and industry event coverage','Worked with animators, voice-over artists, filmmakers and influencers','Helped build one of the best-known YouTube channels in email marketing']},
+ {t:'Video Editor',d:5.5,id:'ed',from:2011,to:2015,fc:[2,2],chips:['Editing and motion graphics','Tutorials, promos, webinars'],img:'hWFtJcP_3k8',k:'Chapter 4 · GetResponse',h:'Video Editor',y:'Dec 2011 to Feb 2015 · Gdańsk',p:['Video editing and motion graphics','Product tutorials, promo videos and webinars'],co:'GetResponse · Gdańsk',b:['Video editing and motion graphics for product tutorials, promo videos and webinars']},
+ {t:'Freelance and teaching',d:5.5,id:'fr',from:2015,to:'now',fc:[1,2],chips:['Motion design and Lottie for brands','Lectured video marketing, 2015 to 2018'],img:'ogk_iq_8Jx8',k:'Chapter 5 · alongside',h:'Freelance and teaching',y:'2015 to now · and WSB University 2015 to 2018',p:['Motion design and Lottie for brands and agencies','Lectured video marketing to postgraduate students'],co:'Self-employed · WSB University Gdańsk',b:['Motion design, product animation and Lottie animations for brands and agencies','Lecturer, postgraduate Brand Management at WSB University (2015 to 2018): video marketing, online marketing and social media','Earlier: freelance web developer and designer (2008 to 2012), IT consultant at Easy Access Technology (2009)']},
+ {t:'In numbers',d:7,id:'stats',img:'aRzCg2gLBFU',k:'',h:'In numbers',y:''},
+ {t:'Open to new roles',d:6,id:'end',img:'ogk_iq_8Jx8',k:'End card',h:'Open to new roles',y:'Senior motion design and product video · SaaS and B2B tech · remote or full-time'}
+];
+const THUMBS=['Dh-i37iUYkI','ogk_iq_8Jx8','UqFpYAMRscE','hby1h2SOqSo','aRzCg2gLBFU','BUV6CTh2wVU','H2gr8Xuzo_s','x8IydBbk6lg','iojlGiU4ACE','TIOqaUY11Ak'];
+const STATS=[[2000,'product videos shipped',1],[15,'years in SaaS'],[10,'languages per launch']];
+const cl=x=>x<0?0:x>1?1:x,lerp=(a,b,t)=>a+(b-a)*t,oExpo=t=>t>=1?1:1-Math.pow(2,-10*t),oCub=t=>1-Math.pow(1-t,3),iCub=t=>t*t*t,ioCub=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const oBack=t=>{const c1=1.5,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+const pr=(lt,a,dur)=>cl((lt-a)/dur);
+const wds=s=>s.split(' ').map(w=>`<span class="w"><span>${esc(w)}</span></span>`).join(' ');
+const TW=420,TH=236,G=16,COLS=6,ROWS=4,ROLES=CH.filter(c=>c.fc);let tilesB=[],stageEl;
+function buildB(){
+ stageEl=document.getElementById('stage');
+ const map={};ROLES.forEach(c=>map[c.fc[1]*COLS+c.fc[0]]=c.img);
+ let th='';for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++){const k=r*COLS+c;th+=`<div class="tile" data-k="${k}" style="left:${c*(TW+G)}px;top:${r*(TH+G)}px"><img src="img/${map[k]||THUMBS[(k*3+r)%THUMBS.length]}.webp" alt=""><u></u></div>`}
+ let h=`<div id="wall">${th}</div><div class="vig"></div>`;
+ h+=`<div class="bsc" data-s="intro"><div class="bc"><div class="bh">${wds('Marcin Struzik')}</div><div class="bs">${wds('Senior Motion Designer · 15+ years in SaaS')}</div></div></div>`;
+ ROLES.forEach((c,j)=>{h+=`<div class="bsc" data-s="${c.id}"><div class="chips">${c.chips.map(b=>`<div class="chip"><b></b>${esc(b)}</div>`).join('')}</div><div class="cnt">0${j+1}<small>OF 0${ROLES.length}</small></div><div class="lt"><div class="yb"><span class="yv">${c.from}</span><small>to ${c.to}</small></div><div class="pn"><div class="bk">${esc(c.k)}</div><h2>${esc(c.h)}</h2><p>${esc(c.y)}</p></div></div></div>`});
+ h+=`<div class="bsc" data-s="stats"><div class="bc"><div class="bh sn" style="font-size:190px"></div><div class="bs sl" style="font-size:30px"></div></div></div>`;
+ h+=`<div class="bsc" data-s="end"><div class="bc"><div class="bk" style="margin-bottom:14px;font-size:16px">${wds('Available now')}</div><div class="bh" style="font-size:124px">${wds('Open to new roles')}</div><div class="bs">${wds('Senior motion design and product video · SaaS and B2B tech')}</div></div></div>`;
+ stageEl.innerHTML=h;
+ tilesB=[...stageEl.querySelectorAll('.tile')].map(el=>({el,img:el.querySelector('img'),u:el.querySelector('u'),k:+el.dataset.k}));
+ const CLIPS=['Dh-i37iUYkI','BUV6CTh2wVU','iojlGiU4ACE','hWFtJcP_3k8','ogk_iq_8Jx8'];
+ tilesB.forEach(o=>{const id=(o.img.getAttribute('src').match(/img\/(.+)\.webp/)||[])[1];if(!CLIPS.includes(id))return;
+  const v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.autoplay=true;v.preload='auto';v.className='cv';v.style.opacity=0;v.src=`clips/${id}.mp4`;
+  v.addEventListener('playing',()=>v.style.opacity=1);v.addEventListener('loadeddata',()=>{try{v.currentTime=(o.k*1.37)%7}catch(e){}});o.el.insertBefore(v,o.u);o.vid=v;v.play().catch(()=>{})});
+ const fit=()=>{stageEl.style.transform=`scale(${document.getElementById('pl').clientWidth/1280})`};new ResizeObserver(fit).observe(document.getElementById('pl'));fit();
+}
+const ctr=(c,r)=>[c*(TW+G)+TW/2,r*(TH+G)+TH/2],OV={x:1300,y:496,s:.56,r:-7};
+function camOf(c,lt){const d=c.d;
+ if(c.fc){const [x,y]=ctr(...c.fc);return{x:x+lt*4,y,s:2.72*(1+.035*lt/d),r:0}}
+ if(c.id==='intro')return{x:OV.x-lt*18,y:OV.y,s:OV.s*(1+.06*lt/d),r:OV.r};
+ if(c.id==='stats')return{x:OV.x+lt*14,y:OV.y,s:.5*(1+.05*lt/d),r:5};
+ return{x:OV.x-lt*10,y:OV.y,s:.6*(1+.07*lt/d),r:-4}}
+function renderB(t){
+ let i=CH.findIndex(c=>t<c.s+c.d);if(i<0)i=CH.length-1;const c=CH[i],lt=t-c.s,d=c.d;
+ let cam=camOf(c,lt);
+ if(i>0){const pc=CH[i-1],f=camOf(pc,pc.d),e=ioCub(pr(lt,0,1.15));if(e<1){const dip=Math.sin(Math.PI*e);cam={x:lerp(f.x,cam.x,e),y:lerp(f.y,cam.y,e),s:Math.exp(lerp(Math.log(f.s),Math.log(cam.s),e))*(1-.42*dip),r:lerp(f.r,cam.r,e)}}}
+ document.getElementById('wall').style.transform=`translate(640px,360px) rotate(${cam.r}deg) scale(${cam.s}) translate(${-cam.x}px,${-cam.y}px)`;
+ const fk=c.fc?c.fc[1]*COLS+c.fc[0]:-1,fe=oCub(pr(lt,.7,.6));
+ const lit=c.id==='stats'?Math.floor(oCub(cl(lt/(d*.9)))*tilesB.length):-1;
+ tilesB.forEach(o=>{let dim;
+  if(fk>=0)dim=o.k===fk?lerp(.55,0,fe):lerp(.45,.72,fe);else if(c.id==='stats')dim=o.k<lit?.32:.78;else if(c.id==='end')dim=.7;else dim=lerp(.8,.6,oCub(cl(lt/2)));
+  if(o.k===fk)dim=Math.max(dim,.18);o.u.style.opacity=dim;o.el.classList.toggle('f',o.k===fk&&fe>.5);
+  (o.vid||o.img).style.transform=`scale(${1.06+.05*Math.sin(t*.35+o.k)}) translateX(${Math.sin(t*.25+o.k*1.7)*6}px)`});
+ stageEl.querySelectorAll('.bsc').forEach(s=>s.style.visibility=s.dataset.s===c.id?'visible':'hidden');
+ const sc=stageEl.querySelector(`.bsc[data-s="${c.id}"]`);if(!sc)return;const x=iCub(pr(lt,d-.45,.4));
+ if(c.fc){const yb=sc.querySelector('.yb'),pn=sc.querySelector('.pn'),e1=oExpo(pr(lt,.9,.7)),e2=oExpo(pr(lt,1.05,.9));
+  yb.style.clipPath=`inset(0 ${(1-e1)*100}% 0 0)`;pn.style.clipPath=`inset(0 ${(1-e2)*100}% 0 0)`;sc.querySelector('.lt').style.transform=`translateY(${x*180}px)`;
+  sc.querySelector('.yv').textContent=Math.round(lerp(c.from-6,c.from,oCub(pr(lt,.9,1))));
+  [...pn.children].forEach((el,k)=>{const e=oExpo(pr(lt,1.25+k*.08,.7));el.style.transform=`translateX(${(1-e)*-30}px)`;el.style.opacity=e});
+  sc.querySelectorAll('.chip').forEach((ch,k)=>{const e=oBack(pr(lt,1.6+k*.28,.7));ch.style.transform=`translateY(${(1-e)*-30}px) scale(${lerp(.8,1,e)})`;ch.style.opacity=cl(pr(lt,1.6+k*.28,.25))*(1-x)});
+  const cn=sc.querySelector('.cnt'),e=oExpo(pr(lt,1,.8));cn.style.opacity=e*(1-x);cn.style.transform=`translateY(${(1-e)*-20}px)`;
+ }else if(c.id==='stats'){const per=d/3,j=Math.min(2,Math.floor(lt/per)),l=lt-j*per,st=STATS[j];
+  const n=Math.round(st[0]*oCub(pr(l,.05,1.2))),e=oExpo(pr(l,0,.7)),xx=iCub(pr(l,per-.35,.3));
+  const sn=sc.querySelector('.sn'),sl=sc.querySelector('.sl');sn.textContent=(st[2]?n.toLocaleString('en-US'):n)+'+';sl.textContent=st[1];
+  sn.style.transform=`translateY(${(1-e)*80-xx*80}px)`;sn.style.opacity=e*(1-xx);sl.style.opacity=oCub(pr(l,.3,.5))*(1-xx);
+ }else sc.querySelectorAll('.w>span').forEach((w,k)=>{const e=oExpo(pr(lt,.35+k*.06,.9));w.style.transform=`translateY(${(1-e)*110-x*110}%)`});
+}
+
+const T=CH.reduce((a,c)=>a+c.d,0);let acc=0;CH.forEach(c=>{c.s=acc;acc+=c.d});
+const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const $=id=>document.getElementById(id);
+$('scenes').innerHTML='<div id="stage"></div>';buildB();
+$('prog').innerHTML=CH.map(c=>`<div class="seg" style="--w:${c.d}" title="${esc(c.t)}"><i></i></div>`).join('');
+$('chs').innerHTML=CH.map((c,i)=>`<button class="chc" data-i="${i}"><img src="img/${c.img}.webp" alt=""><div><b>${esc(c.t)}</b><span>${mmss(c.s)}</span></div></button>`).join('');
+$('roles').innerHTML=CH.filter(c=>c.b).map(c=>`<article class="rl" id="r-${CH.indexOf(c)}"><time><b>${mmss(c.s)}</b>${esc(c.y.split(' · ')[0])}</time><div><h3>${esc(c.h)}</h3><p class="co">${esc(c.co)}</p><ul>${c.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article>`).join('');
+const recs=[["kasia","Katarzyna Gołąb","Brand Marketing Manager","If you're looking for someone to make great video content, stop looking. Marcin is your guy. We worked together at GetResponse for 4 years, both doing video. He brought AI into our processes and set things up so we could get work done much faster without the quality dropping (even improving)."],
+["michalb","Michał Borowczyk","PPC Performance Marketing","For four years Marcin was the person behind the video creatives I relied on. His edits are polished, thoughtful and built to perform, not just to look good."],
+["kasiaw","Katarzyna Woźniak","Marketing Specialist","A highly skilled video creator and motion graphics designer with a great eye for detail. He isn't afraid to suggest improvements or introduce new tools and workflows that make the creative process smoother."],
+["pedro","Pedro Simão","Product Marketing Manager","What really stands out about Marcin is his willingness to embrace new challenges and constantly level up. A game changer for our projects."],
+["irek","Irek Klimczak","","Marcin has the knowledge, the ideas and the patience: a power trio that got us through dozens of content projects. Top class!"],
+["agnes","Agnes Józwiak","","Besides great attention to detail, Marcin always had great and creative ideas. Always very professional, delivering on time and within the scope."],
+["sara","Sara Kavanagh","MD & Co-Founder","An imaginative and innovative video maker. His humor, passion, and skills make video projects not only enjoyable but also successful."]];
+const like='<svg viewBox="0 0 24 24"><path d="M2 10h4v11H2zm6 11h9.2a2 2 0 0 0 2-1.6l1.6-7A2 2 0 0 0 18.8 10H14l.8-4.2A1.6 1.6 0 0 0 12 4.6L8 10z"/></svg>';
+$('cms').innerHTML=`<div class="c"><img src="img/portrait-marcin.webp" alt=""><div><div class="pin">📌 Pinned by Marcin Struzik</div><div class="h">@marcinstruzik <span>author</span></div><p>Thanks for watching. Everything in the chapters above comes from my LinkedIn. The comments below are real recommendations from people I worked with.</p></div></div>`+recs.map(([im,n,r,q],i)=>`<div class="c"><img src="img/person-${im}.webp" alt=""><div><div class="h">${esc(n)}<span>${esc(r||'Recommendation')} · LinkedIn</span></div><p>${esc(q)}</p><div class="act"><span>${like} ${[214,128,96,87,64,51,42][i]}</span><span class="heart"><img src="img/portrait-marcin.webp" alt="">❤</span><span>Reply</span></div></div></div>`).join('');
+const ups=[['Dh-i37iUYkI','Brand film, 2D motion','Customer journey · GetResponse','1:00'],['ogk_iq_8Jx8','Feature launch, UI animation','AI course builder · GetResponse','0:42'],['friday-1742','Friday 17:42, a browser game I built','Built by Marcin · play it','GAME',"https://imstruzik.com/play/"],['aRzCg2gLBFU','30s promo, motion graphics','Template library · GetResponse','0:30'],['brand-library','Brand video library','Built by Marcin · web app','APP'],['MN7-9vy0_5I','Product teaser, live action + UI','Waitlist launch · GetResponse','0:42'],['hby1h2SOqSo','30s promo, UI animation','Email designer · GetResponse','0:30'],['UqFpYAMRscE','30s promo, UI animation','Email, SMS, push · GetResponse','0:30'],['iojlGiU4ACE','Campaign film, UI animation','Course platform · GetResponse','1:26']];
+$('up').innerHTML=ups.map(([im,t,m,d,href])=>`<a class="up" href="${href||'https://imstruzik.com/#work'}"><div class="th"><img src="img/${im}.webp" alt="" loading="lazy"><em>${d}</em></div><div><b>${esc(t)}</b><span>${esc(m)}</span></div></a>`).join('');
+let t=0,play=!matchMedia('(prefers-reduced-motion: reduce)').matches,cur=-1,last=performance.now();
+const segs=[...document.querySelectorAll('.seg i')],scs=[...document.querySelectorAll('.sc')],cards=[...document.querySelectorAll('.chc')];
+const setPP=()=>{$('pp').textContent=play?'❚❚':'▶';$('pp').setAttribute('aria-label',play?'Pause':'Play')};setPP();
+const loop=now=>{if(play){t+=(now-last)/1000;if(t>=T){t=T-.001;play=false;setPP()}}last=now;
+ let i=CH.findIndex(c=>t<c.s+c.d);if(i<0)i=CH.length-1;
+ renderB(t);if(i!==cur){cur=i;cards.forEach((c,j)=>c.classList.toggle('on',j===i));$('chn').textContent='· '+CH[i].t}
+ segs.forEach((s,j)=>{const c=CH[j];s.style.width=Math.max(0,Math.min(1,(t-c.s)/c.d))*100+'%'});
+ $('tc').textContent=`${mmss(t)} / ${mmss(T)}`;requestAnimationFrame(loop)};requestAnimationFrame(loop);
+const seek=i=>{t=CH[i].s+.01;cur=-1;play=true;setPP()};
+$('pp').addEventListener('click',e=>{e.stopPropagation();if(t>=T-.01)t=0;play=!play;setPP()});
+$('pl').addEventListener('click',()=>{play=!play;setPP()});
+$('prog').addEventListener('click',e=>{e.stopPropagation();const r=e.currentTarget.getBoundingClientRect();t=(e.clientX-r.left)/r.width*T;cur=-1});
+cards.forEach(c=>c.addEventListener('click',()=>{const i=+c.dataset.i;seek(i);const r=document.getElementById('r-'+i);if(r){document.querySelectorAll('.rl').forEach(x=>x.classList.remove('hi'));r.classList.add('hi')}scrollTo({top:0,behavior:'smooth'})}));
+
+{const pl=document.getElementById('pl');let tm;const wake=()=>{pl.classList.remove('idle');clearTimeout(tm);tm=setTimeout(()=>{if(play)pl.classList.add('idle')},2200)};['mousemove','touchstart','click'].forEach(ev=>pl.addEventListener(ev,wake,{passive:true}));pl.addEventListener('mouseleave',()=>{if(play)pl.classList.add('idle')});wake();}
+}
+</script>
+</body>
+</html>

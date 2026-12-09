@@ -32,4 +32,5 @@ https://imstruzik.com/downloads/: Email Blur, a browser extension Marcin built t
 
 ## What I use
 
+https://imstruzik.com/cv/: Marcin's video CV: roles from Video Editor (2011) to Senior Motion Designer, skills and recommendations, laid out like a video watch page.
 https://imstruzik.com/uses/: the tools Marcin uses and recommends for video work, with affiliate links marked.
