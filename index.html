@@ -130,12 +130,13 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .chip{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--ink);color:var(--k);padding:4px 9px;border-radius:999px;vertical-align:2px;margin-left:4px}
 .ctas{display:flex;gap:10px;flex-wrap:wrap}
 
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .facts div{padding:26px 22px 24px 0}
 .facts div+div{padding-left:22px;border-left:1px solid var(--line)}
 .facts b{display:block;font-size:clamp(30px,3.4vw,48px);font-weight:600;letter-spacing:-.04em;line-height:1}
 .facts span{display:block;color:var(--mute);font-size:15px;margin-top:8px}
-@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){grid-column:1/-1;border-left:0;padding-left:0;border-top:1px solid var(--line)}}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0;padding-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+.facts a{display:block}.facts a span i{font-style:normal;display:inline-block;transition:transform .25s}.facts a:hover span i{transform:translateX(4px)}.facts a:hover span{color:var(--ink)}
 
 .marq{overflow:hidden;padding:34px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marq-l{font-size:14px;color:var(--mute);text-align:center;margin:clamp(40px,5vw,64px) 0 0}
@@ -317,6 +318,15 @@ a.bc:hover{border-color:var(--ink)}
 @media(max-width:700px){.case .kp{grid-template-columns:1fr}.case .kp div{border-left:0;padding-left:0;border-top:1px solid var(--line)}.case .kp div:first-child{border-top:0}.trio{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.flow .ar{transform:rotate(90deg);justify-self:center}}
 @media(prefers-reduced-motion:reduce){#cs .sheet{transition:none}}
 html.cs-open{overflow:hidden}
+.band{background:#0d0e10;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:clamp(20px,3vw,40px) 0}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 clamp(22px,2.6vw,36px)}
+.proof div{padding:18px 0 18px 22px;border-left:1px solid var(--line)}.proof div:first-child{border-left:0;padding-left:0}
+.proof b{display:block;font-size:clamp(26px,2.8vw,38px);letter-spacing:-.04em;font-weight:600;line-height:1.05}.proof span{color:var(--mute);font-size:15px}
+@media(max-width:700px){.proof{grid-template-columns:1fr}.proof div{border-left:0;padding-left:0;border-top:1px solid var(--line)}.proof div:first-child{border-top:0}}
+.bc .go{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:9px 10px 9px 18px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;font-size:15px;font-weight:600;transition:background-color .25s,color .25s,border-color .25s}
+.bc .go i{font-style:normal;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--k);font-size:13px;transition:transform .25s cubic-bezier(.2,.7,.2,1),background-color .25s,color .25s}
+a.bc:hover .go{background:var(--ink);color:var(--k);border-color:var(--ink)}
+a.bc:hover .go i{background:var(--k);color:var(--ink);transform:translateX(3px)}
 </style>
 </head>
 <body>
@@ -332,7 +342,7 @@ html.cs-open{overflow:hidden}
     <div class="fly" id="fly" aria-hidden="true"></div>
     <h1><span class="g">I turn complex software into</span> videos people&nbsp;finish.</h1>
     <div class="hero-b">
-      <p class="who"><b>Motion designer, product video</b> <span class="chip">AI-native</span><br>15+ years making SaaS products look as good as they work. Script, edit, motion, UI animation.</p>
+      <p class="who"><b>Motion designer, product video</b> <span class="chip">AI-native</span><br>15+ years making SaaS products look as good as they work. Script, edit, motion, UI animation, plus <a href="#built" style="border-bottom:1.5px solid currentColor">the tools that make it faster</a>.</p>
       <div class="ctas"><a class="pill-btn pb-k" href="#work">See my work <span class="ar">&darr;</span></a><a class="pill-btn pb-o" href="https://www.linkedin.com/in/imstruzik/" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
   </section>
@@ -342,6 +352,7 @@ html.cs-open{overflow:hidden}
       <div><b>15+ yrs</b><span>in SaaS</span></div>
       <div><b>2,000+</b><span>product videos shipped</span></div>
       <div><b>Now</b><span>available, in-house or remote</span></div>
+      <div><a href="#built"><b>3 tools</b><span>I built to speed up my work <i>&rarr;</i></span></a></div>
     </div>
   </div>
 
@@ -358,14 +369,17 @@ html.cs-open{overflow:hidden}
   </section>
 
 
+  <div class="band">
   <section class="sec wrap" id="built">
-    <div class="sh rv"><h2>Things I built<sup>3</sup></h2><p style="color:var(--ink);font-size:20px;letter-spacing:-.01em">Not only videos. With AI coding tools I design and ship working products, end to end.</p></div>
+    <div class="sh rv"><h2>Things I built<sup>3</sup></h2><p style="color:var(--ink);font-size:20px;letter-spacing:-.01em">Not just good-looking videos. I build the tools that make the work faster, with AI coding tools, end to end.</p></div>
+    <div class="proof rv"><div><b>~4 h</b><span>of masking saved on every 3-minute video</span></div><div><b>1 library</b><span>for social, PPC and Customer Success</span></div><div><b>0 handoffs</b><span>from idea to working product</span></div></div>
     <div class="built">
-      <a class="bc rv" href="/play/"><span class="n">01</span><div class="m"><img src="/assets/built/friday-1742.webp" alt="Friday 17:42 game" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Browser game</span><h3>Friday 17:42</h3><p>A 2D office platformer: 6 levels, a leaderboard, corporate enemies and me as the hero.</p><span class="go">Play it &rarr;</span></div></a>
-      <a class="bc rv" href="#case-email-blur" data-case="email-blur"><span class="n">02</span><div class="m"><img src="/assets/library/email-blur-card.webp" alt="Email Blur extension" width="1080" height="740" loading="lazy" decoding="async"></div><div><span class="tag">Chrome extension</span><h3>Email Blur</h3><p>Blurs email addresses while you record your screen, so demos never leak customer data.</p><span class="go">Read the case study &rarr;</span></div></a>
-      <a class="bc rv" href="#case-brand-library" data-case="brand-library"><span class="n">03</span><div class="m"><img src="/assets/built/brand-library.webp" alt="Searchable brand video library with filters and previews (names and visuals anonymised)" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Web app</span><h3>Brand video library</h3><p>A searchable library for brand videos, built with AI coding tools: filter by campaign, format and language, preview in the page and download the version you need.</p><span class="go">Read the case study &rarr;</span></div></a>
+      <a class="bc rv" href="#case-email-blur" data-case="email-blur"><span class="n">01</span><div class="m"><img src="/assets/library/email-blur-card.webp" alt="Email Blur extension" width="1080" height="740" loading="lazy" decoding="async"></div><div><span class="tag">Chrome extension</span><h3>Email Blur</h3><p>Blurs email addresses while you record your screen, so demos never leak customer data.</p><span class="go">Read the case study <i>&rarr;</i></span></div></a>
+      <a class="bc rv" href="#case-brand-library" data-case="brand-library"><span class="n">02</span><div class="m"><img src="/assets/built/brand-library.webp" alt="Searchable brand video library with filters and previews (names and visuals anonymised)" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Web app</span><h3>Brand video library</h3><p>A searchable library for brand videos, built with AI coding tools: filter by campaign, format and language, preview in the page and download the version you need.</p><span class="go">Read the case study <i>&rarr;</i></span></div></a>
+      <a class="bc rv" href="/play/"><span class="n">03</span><div class="m"><img src="/assets/built/friday-1742.webp" alt="Friday 17:42 game" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Browser game</span><h3>Friday 17:42</h3><p>A 2D office platformer: 6 levels, a leaderboard, corporate enemies and me as the hero.</p><span class="go">Play it <i>&rarr;</i></span></div></a>
     </div>
   </section>
+  </div>
 
   <section class="sec wrap">
     <div class="sh rv"><h2>What you get</h2></div>
