@@ -139,7 +139,7 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .hero-b{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap;margin-top:clamp(28px,4vw,52px)}
 .who{max-width:520px;font-size:clamp(17px,1.5vw,20px);color:var(--mute)}
 .who b{color:var(--ink);font-weight:600}
-.chip{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8b9099;vertical-align:2px;margin-left:8px}.chip::before{content:"";width:1px;height:14px;background:rgba(255,255,255,.22);margin-right:7px}
+.chip{white-space:nowrap;font-weight:600;color:#f2f3f5}.chip::before{content:"\00B7";margin:0 .45em 0 .2em;color:#6b7078}@media(max-width:620px){.chip{display:block}.chip::before,.chip+br{display:none}}
 .ctas{display:flex;gap:10px;flex-wrap:wrap}
 
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
