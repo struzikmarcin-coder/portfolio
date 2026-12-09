@@ -264,6 +264,59 @@ a.bc:hover{border-color:var(--ink)}
 #lb .fr{aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden}
 #lb iframe{width:100%;height:100%;border:0}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}.grid40 i{opacity:1;transform:none}}
+
+/* case studies (in-page sheet) */
+.bc .go b{font-weight:600}
+#cs{position:fixed;inset:0;z-index:70;background:rgba(8,9,10,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);visibility:hidden;opacity:0;transition:opacity .3s,visibility 0s .3s}
+#cs.on{visibility:visible;opacity:1;transition:opacity .3s}
+#cs .sheet{position:absolute;left:0;right:0;bottom:0;top:clamp(0px,4vh,40px);background:var(--bg);border-top:1px solid var(--line);border-radius:24px 24px 0 0;overflow-y:auto;overscroll-behavior:contain;transform:translateY(40px);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+#cs.on .sheet{transform:none}
+#cs .x{position:sticky;top:16px;float:right;margin:16px 16px 0 0;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:var(--k);font-size:24px;cursor:pointer;transition:transform .2s}
+#cs .x:hover{transform:rotate(90deg)}
+.case{display:none;max-width:880px;margin:0 auto;padding:clamp(40px,7vw,84px) 20px 80px}
+.case.on{display:block}
+.case .ey{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--mute);display:flex;align-items:center;gap:8px}
+.case .ey::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.case h2{font-size:clamp(34px,5.4vw,64px);letter-spacing:-.045em;line-height:1;font-weight:600;margin:16px 0 20px}
+.case .dek{font-size:clamp(18px,1.8vw,21px);color:var(--mute);max-width:56ch;margin:0}
+.case .kp{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:40px 0}
+.case .kp div{padding:22px 0 22px 22px;border-left:1px solid var(--line)}
+.case .kp div:first-child{border-left:0;padding-left:0}
+.case .kp b{display:block;font-size:clamp(34px,4.4vw,52px);letter-spacing:-.04em;font-weight:600;line-height:1}
+.case .kp span{color:var(--mute);font-size:15px}
+.case h3{font-size:clamp(24px,2.6vw,30px);letter-spacing:-.03em;font-weight:600;margin:48px 0 12px}
+.case p{color:#c9ced6;max-width:64ch;margin:0 0 14px}
+.case ul{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:10px}
+.case li{position:relative;padding-left:22px;color:#c9ced6;max-width:64ch}
+.case li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.case li b{color:var(--ink);font-weight:600}
+.case figure{margin:28px 0}
+.case figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.case figcaption{font-size:14px;color:var(--dim);margin-top:10px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.trio figure{margin:0}.trio figcaption{color:var(--mute)}
+.trio figure:last-child figcaption{color:var(--ink);font-weight:600}
+.ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1200/740;cursor:ew-resize;touch-action:pan-y;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;pointer-events:none}
+.ba .top{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .hd{position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:var(--k);transform:translateX(-1px)}
+.ba .hd::after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--k);color:var(--ink);display:grid;place-items:center;font-size:18px}
+.ba .lb{position:absolute;top:14px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--k);color:var(--ink);padding:6px 10px;border-radius:999px}
+.calc{border:1px solid var(--line);border-radius:18px;padding:8px 24px;margin:20px 0}
+.calc div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);color:#c9ced6}
+.calc div:last-child{border-bottom:0;color:var(--ink);font-weight:600}
+.calc b{font-weight:600;color:var(--ink);white-space:nowrap}
+.flow{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;margin:24px 0}
+.flow .src{display:flex;flex-wrap:wrap;gap:8px}
+.flow .src span{padding:9px 14px;border:1px dashed rgba(255,255,255,.25);border-radius:999px;color:var(--mute);font-size:15px}
+.flow .src span.no{text-decoration:line-through;text-decoration-color:rgba(255,255,255,.35)}
+.flow .ar{font-size:28px;color:var(--mute)}
+.flow .dst{padding:18px 20px;border-radius:16px;background:var(--ink);color:var(--k);font-weight:600;font-size:18px;letter-spacing:-.01em}
+.flow .dst small{display:block;font-weight:500;font-size:14px;color:#55595f}
+.case .end{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){.case .kp{grid-template-columns:1fr}.case .kp div{border-left:0;padding-left:0;border-top:1px solid var(--line)}.case .kp div:first-child{border-top:0}.trio{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.flow .ar{transform:rotate(90deg);justify-self:center}}
+@media(prefers-reduced-motion:reduce){#cs .sheet{transition:none}}
+html.cs-open{overflow:hidden}
 </style>
 </head>
 <body>
@@ -309,8 +362,8 @@ a.bc:hover{border-color:var(--ink)}
     <div class="sh rv"><h2>Things I built<sup>3</sup></h2><p style="color:var(--ink);font-size:20px;letter-spacing:-.01em">Not only videos. With AI coding tools I design and ship working products, end to end.</p></div>
     <div class="built">
       <a class="bc rv" href="/play/"><span class="n">01</span><div class="m"><img src="/assets/built/friday-1742.webp" alt="Friday 17:42 game" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Browser game</span><h3>Friday 17:42</h3><p>A 2D office platformer: 6 levels, a leaderboard, corporate enemies and me as the hero.</p><span class="go">Play it &rarr;</span></div></a>
-      <a class="bc rv" href="/downloads/"><span class="n">02</span><div class="m"><img src="/assets/library/email-blur-card.webp" alt="Email Blur extension" width="1080" height="740" loading="lazy" decoding="async"></div><div><span class="tag">Chrome extension</span><h3>Email Blur</h3><p>Blurs email addresses while you record your screen, so demos never leak customer data.</p><span class="go">Get it free &rarr;</span></div></a>
-      <div class="bc rv"><span class="n">03</span><div class="m"><img src="/assets/built/brand-library.webp" alt="Searchable brand video library with filters and previews (names and visuals anonymised)" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Web app</span><h3>Brand video library</h3><p>A searchable library for brand videos, built with AI coding tools: filter by campaign, format and language, preview in the page and download the version you need.</p></div></div>
+      <a class="bc rv" href="#case-email-blur" data-case="email-blur"><span class="n">02</span><div class="m"><img src="/assets/library/email-blur-card.webp" alt="Email Blur extension" width="1080" height="740" loading="lazy" decoding="async"></div><div><span class="tag">Chrome extension</span><h3>Email Blur</h3><p>Blurs email addresses while you record your screen, so demos never leak customer data.</p><span class="go">Read the case study &rarr;</span></div></a>
+      <a class="bc rv" href="#case-brand-library" data-case="brand-library"><span class="n">03</span><div class="m"><img src="/assets/built/brand-library.webp" alt="Searchable brand video library with filters and previews (names and visuals anonymised)" width="1280" height="720" loading="lazy" decoding="async"></div><div><span class="tag">Web app</span><h3>Brand video library</h3><p>A searchable library for brand videos, built with AI coding tools: filter by campaign, format and language, preview in the page and download the version you need.</p><span class="go">Read the case study &rarr;</span></div></a>
     </div>
   </section>
 
@@ -349,6 +402,92 @@ a.bc:hover{border-color:var(--ink)}
   <div class="ctas"><a class="pill-btn pb-w" href="mailto:hello@imstruzik.com?subject=Role%20for%20Marcin">Email me</a><a class="pill-btn pb-o" href="https://www.linkedin.com/in/imstruzik/" target="_blank" rel="noopener">LinkedIn</a></div>
   <div class="foot"><span>&copy; 2026 Marcin Struzik</span><nav><a href="/notes/">The AI Cut</a><a href="/downloads/">Free library</a><a href="/uses/">What I use</a><a href="/privacy/">Privacy</a></nav></div>
 </div></footer>
+
+<div id="cs" role="dialog" aria-modal="true" aria-label="Case study">
+ <div class="sheet" id="cs-sheet">
+  <button class="x" id="cs-x" aria-label="Close case study">&times;</button>
+
+  <article class="case" id="case-email-blur" data-case="email-blur">
+   <div class="ey">Case study &middot; Chrome extension</div>
+   <h2>Email Blur: hours of masking, replaced by one click</h2>
+   <p class="dek">Product demos get recorded on real accounts, and real accounts are full of customer emails. I built a small browser extension that hides them before I press record.</p>
+   <div class="kp"><div><b>~4 h</b><span>of manual masking saved on a 3-minute video</span></div><div><b>1 click</b><span>to switch it on before recording</span></div><div><b>0</b><span>data sent anywhere, it runs locally</span></div></div>
+
+   <h3>The problem</h3>
+   <p>In product videos we never show who the customers are. But a demo account is never empty: contact lists, inboxes, notifications and settings pages all show real email addresses.</p>
+   <p>So every shot with an address had to be fixed in post. Draw a mask, track it while the page scrolls, check every frame, and render again when one address slipped through.</p>
+
+   <h3>Why the existing tools fell short</h3>
+   <p>Screen Studio, which I use for every recording, has only limited ways to hide parts of the screen. The browser extensions I found covered text with black bars or pixel blocks. That looks like a censored document, not a polished product video.</p>
+   <div class="trio">
+    <figure><img src="/assets/work/email-blur/bar.webp" alt="Contact list with emails covered by black bars" width="1200" height="740" loading="lazy" decoding="async"><figcaption>Black bars</figcaption></figure>
+    <figure><img src="/assets/work/email-blur/pix.webp" alt="Contact list with emails covered by pixel blocks" width="1200" height="740" loading="lazy" decoding="async"><figcaption>Pixel blocks</figcaption></figure>
+    <figure><img src="/assets/work/email-blur/blur.webp" alt="Contact list with emails softly blurred by Email Blur" width="1200" height="740" loading="lazy" decoding="async"><figcaption>Email Blur</figcaption></figure>
+   </div>
+
+   <h3>What I built</h3>
+   <p>An extension tuned to the way I record, built with AI coding tools.</p>
+   <ul>
+    <li><b>Finds every address on the page</b>, including ones that load later, appear while scrolling or get typed into a field.</li>
+    <li><b>A soft blur that fits the product UI</b>, so the shot still looks designed.</li>
+    <li><b>One click on the envelope icon</b> turns it on or off. No setup, no account.</li>
+    <li><b>Private by design:</b> it only asks for storage permission and never touches the network.</li>
+   </ul>
+   <figure>
+    <div class="ba" id="ba" style="--p:50%">
+     <img src="/assets/work/email-blur/raw.webp" alt="Contact list with readable emails" width="1200" height="740" loading="lazy" decoding="async">
+     <img class="top" src="/assets/work/email-blur/blur.webp" alt="The same list with Email Blur on" width="1200" height="740" loading="lazy" decoding="async">
+     <span class="hd"></span><span class="lb" style="left:14px">Off</span><span class="lb" style="right:14px">On</span>
+    </div>
+    <figcaption>Drag to compare. Example data, not a real account.</figcaption>
+   </figure>
+
+   <h3>The result</h3>
+   <p>A typical 3-minute product tutorial, before and after:</p>
+   <div class="calc">
+    <div><span>Shots with an email on screen</span><b>~40</b></div>
+    <div><span>Masking and tracking one shot by hand</span><b>~6 min</b></div>
+    <div><span>Masking per video, before</span><b>~4 h</b></div>
+    <div><span>Masking per video, with Email Blur</span><b>0 min</b></div>
+   </div>
+   <p>No more re-renders because one address slipped through, and the edit starts the moment the recording ends.</p>
+   <div class="end"><a class="pill-btn pb-k" href="/downloads/#email-blur">Get Email Blur free <span class="ar">&rarr;</span></a><button class="pill-btn pb-o" type="button" data-close>Back to the portfolio</button></div>
+  </article>
+
+  <article class="case" id="case-brand-library" data-case="brand-library">
+   <div class="ey">Case study &middot; Web app</div>
+   <h2>A brand video library the whole company can use</h2>
+   <p class="dek">When a team ships up to 10 videos a day, the hard part is not making them. It is making sure everyone else can find, reuse and download the right version.</p>
+   <div class="kp"><div><b>10</b><span>videos a day on busy weeks</span></div><div><b>3</b><span>teams beyond social that reuse the content</span></div><div><b>1</b><span>place instead of links scattered across tools</span></div></div>
+
+   <h3>The problem</h3>
+   <p>Every video gets repurposed. Social needs it, but so do PPC for ads and Customer Success for onboarding and support. Nobody wants to dig through Jira, Trello and Asana tickets looking for a Dropbox link, and half of those links point to an old version.</p>
+   <div class="flow">
+    <div class="src"><span class="no">Jira tickets</span><span class="no">Trello cards</span><span class="no">Asana tasks</span><span class="no">Old Dropbox links</span><span class="no">&ldquo;Can you send me that video?&rdquo;</span></div>
+    <div class="ar">&rarr;</div>
+    <div class="dst">One searchable library<small>always the latest version, every format</small></div>
+   </div>
+
+   <h3>Why not just buy a tool</h3>
+   <p>Brand asset platforms like Brandfolder solve this, but they mean another paid seat for every team and another migration. The videos already lived in Dropbox, so I built the missing layer on top of it, with AI coding tools.</p>
+
+   <h3>What I built</h3>
+   <figure><img src="/assets/built/brand-library.webp" alt="Brand video library with search, filters and previews (names and visuals anonymised)" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Names and visuals anonymised.</figcaption></figure>
+   <ul>
+    <li><b>Search and filters</b> by campaign, format, language and tag, classified automatically from the folder structure.</li>
+    <li><b>Preview in the page</b> and download the exact format you need, 9:16, 4:5 or 16:9, without a Dropbox account.</li>
+    <li><b>&ldquo;What&rsquo;s new since your last visit&rdquo;</b>, versions and duplicate detection, so nobody posts an outdated cut.</li>
+    <li><b>Copy for Slack</b> and campaign bundle links, so a whole launch can be shared in one message.</li>
+    <li><b>Request a video</b> button that opens a ready-made ticket for the video team.</li>
+    <li><b>Security first:</b> a static site with no backend, read-only access to Dropbox and a strict content policy, built to sit behind the company login.</li>
+   </ul>
+
+   <h3>The result</h3>
+   <p>After the demo the reaction was simple: we need this for all design materials, not just video. The security review praised the read-only, no-backend approach.</p>
+   <div class="end"><a class="pill-btn pb-k" href="mailto:hello@imstruzik.com?subject=Brand%20video%20library">Ask me about it <span class="ar">&rarr;</span></a><button class="pill-btn pb-o" type="button" data-close>Back to the portfolio</button></div>
+  </article>
+ </div>
+</div>
 
 <div id="lb" role="dialog" aria-modal="true" aria-label="Video player">
   <div class="in">
@@ -400,6 +539,27 @@ const close=()=>{lb.classList.remove('on');fr.innerHTML=''};
 document.addEventListener('click',e=>{const p=e.target.closest('[data-play]');if(p){e.preventDefault();open(p.dataset.play,p.dataset.title)}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close();const p=e.target.closest&&e.target.closest('[role=button][data-play]');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(p.dataset.play,p.dataset.title)}});
 document.getElementById('lb-x').onclick=close;
+{
+const cs=document.getElementById('cs'),sh=document.getElementById('cs-sheet');let lastFocus=null;
+const openCase=(id,push)=>{const a=document.getElementById('case-'+id);if(!a)return;
+ document.querySelectorAll('.case').forEach(c=>c.classList.toggle('on',c===a));lastFocus=document.activeElement;
+ cs.classList.add('on');document.documentElement.classList.add('cs-open');sh.scrollTop=0;
+ if(push)history.pushState({cs:id},'','#case-'+id);document.getElementById('cs-x').focus({preventScroll:true});
+ if(window.umami)umami.track('case-study',{id})};
+const closeCase=fromPop=>{if(!cs.classList.contains('on'))return;cs.classList.remove('on');document.documentElement.classList.remove('cs-open');
+ if(!fromPop&&location.hash.startsWith('#case-'))history.pushState({},'',location.pathname+location.search);if(lastFocus)lastFocus.focus({preventScroll:true})};
+document.querySelectorAll('[data-case]').forEach(el=>{if(el.tagName==='A')el.addEventListener('click',e=>{e.preventDefault();openCase(el.dataset.case,true)})});
+document.getElementById('cs-x').onclick=()=>closeCase();
+cs.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeCase());
+cs.addEventListener('click',e=>{if(e.target===cs)closeCase()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeCase()});
+addEventListener('popstate',()=>{const m=location.hash.match(/^#case-(.+)$/);m?openCase(m[1],false):closeCase(true)});
+const m0=location.hash.match(/^#case-(.+)$/);if(m0)openCase(m0[1],false);
+const ba=document.getElementById('ba');if(ba){const set=x=>{const r=ba.getBoundingClientRect();ba.style.setProperty('--p',Math.max(0,Math.min(100,(x-r.left)/r.width*100))+'%')};
+ let drag=false;ba.addEventListener('pointerdown',e=>{drag=true;ba.setPointerCapture(e.pointerId);set(e.clientX)});ba.addEventListener('pointermove',e=>{if(drag)set(e.clientX)});ba.addEventListener('pointerup',()=>drag=false);
+ ba.tabIndex=0;ba.setAttribute('role','slider');ba.setAttribute('aria-label','Compare with and without Email Blur');ba.addEventListener('keydown',e=>{const p=parseFloat(getComputedStyle(ba).getPropertyValue('--p'))||50;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();ba.style.setProperty('--p',Math.max(0,Math.min(100,p+(e.key==='ArrowLeft'?-5:5)))+'%')}})}
+}
+
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
 }
 </script>
