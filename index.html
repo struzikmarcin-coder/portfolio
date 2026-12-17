@@ -611,6 +611,7 @@ const recs=[
   ["agnes","Agnes Józwiak","Senior Product Marketing Manager","https://www.linkedin.com/in/agneswjozwiak/","Besides great attention to detail, Marcin always had great and creative ideas. With his can-do attitude he was always very professional, delivering on time and within the scope. I would highly recommend Marcin as a video creator and editor."],
   ["sara","Sara Kavanagh","MD & Co-Founder","https://www.linkedin.com/in/srkavanagh/","Marcin is an imaginative and innovative video maker. Working on projects, copy, or the overall concept of videos is really easy thanks to his creative ideas and quick turnaround time. His humor, passion, and skills make video projects not only enjoyable but also successful."],
   ["adrianna","Adrianna Jaksina","Founder","https://www.linkedin.com/in/adrianna-jaksina-ajc/","Founders reading this: this is your guy for launch videos. And he's fun too. Take it from me :)"],
+  ["iwona","Iwona Polak","Head of Marketing","https://www.linkedin.com/in/iwonapolak/","One of the best video creators for SaaS companies. Highly recommended!"],
   ["daria","Daria Love","Product Marketing & GTM Strategist","https://www.linkedin.com/in/lovedaria/","Can't recommend Marcin enough! If you're looking for an experienced video editor with an impeccable attention to detail, he's your person!"],
   ["abby","Abby Hartz","COO","https://www.linkedin.com/in/abby-hehemann/","Best of the best. Couldn't have done those thousands and thousands of recordings with anyone else or better. So grateful to have had you as a colleague and friend for so long!"],
   ["monika","Monika Baldysiak","Lead UX Designer","https://www.linkedin.com/in/monikabaldysiak/","Marcin is one of The Best People you can ever work with!!"],
@@ -626,7 +627,7 @@ const recCards=(()=>{const t=document.createElement('div');t.innerHTML=recs.map(
 (()=>{const box=document.getElementById('recs-list');let last=0;
 const lay=()=>{const g=parseFloat(getComputedStyle(box).columnGap)||16,W=box.clientWidth,n=Math.max(1,Math.min(3,Math.floor((W+g)/(300+g))));if(n===last)return;last=n;
 box.innerHTML='';const cols=[...Array(n)].map(()=>{const c=document.createElement('div');c.className='rcol';box.appendChild(c);return c});
-recCards.forEach(el=>{const c=cols.reduce((a,b)=>b.offsetHeight<a.offsetHeight?b:a);c.appendChild(el)})};
+recCards.forEach(el=>cols[0].appendChild(el));const hs=new Map(recCards.map(el=>[el,el.offsetHeight]));const [first,...rest]=recCards;const H=cols.map(()=>0);const put=el=>{let k=0;H.forEach((h,i)=>{if(h<H[k])k=i});cols[k].appendChild(el);H[k]+=hs.get(el)};put(first);rest.sort((x,y)=>hs.get(y)-hs.get(x)).forEach(put)};
 lay();let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(lay,150)});
 document.fonts&&document.fonts.ready.then(()=>{last=0;lay()})})();
 const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>10),{passive:true});
