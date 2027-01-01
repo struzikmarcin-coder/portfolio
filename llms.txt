@@ -1,45 +1,47 @@
 # imstruzik.com
 
-> Marcin Struzik is a senior motion designer in Poland, with 15+ years in
-> SaaS product marketing video and 2,000+ product videos shipped. He covers scripting, editing,
-> motion design and UI animation, works AI-native, and is open to new roles (in-house or remote).
-> The site holds his selected work, a video CV, recommendations from colleagues, case studies of tools he built, and
-> The AI Cut: practical notes on using AI in a real video workflow without losing the craft.
+> Marcin Struzik is a senior motion designer based in Gdańsk, Poland, with 15+ years in SaaS and
+> 2,000+ product videos shipped. He covers scripting, editing, motion design and UI animation,
+> works AI-native, and is open to new roles (in-house or remote).
 
-Last updated: 2026-12-09. Instagram: https://www.instagram.com/imstruzik/
+Last updated: 2027-01-01.
 
-## Home
+## Key facts
 
-https://imstruzik.com/: selected work (12 product videos: brand films, feature launches, UI animation, live action), recommendations and tools built by Marcin.
+- Name: Marcin Struzik (online: imstruzik)
+- Role: Senior Motion Designer. Looking for motion design, product video or video lead roles.
+- Experience: GetResponse, 2011 to 2026: Video Editor (2011 to 2015), Video Manager (2015 to 2019), Senior Video Editor, Motion Design (2019 to 2026). Freelance motion design alongside. Lectured video marketing at WSB University in Gdańsk (2015 to 2018).
+- Tools: After Effects, Premiere Pro, Figma, Remotion, Claude Code, Illustrator, Photoshop, Lottie, ElevenLabs, Screen Studio.
+- Languages: Polish, English.
+- Contact: hello@imstruzik.com, https://www.linkedin.com/in/stroozik/
 
-## Video CV
+## Main pages
 
-https://imstruzik.com/cv/: Marcin's CV laid out like a video watch page. Roles: Senior Video Editor (Motion Design) (2019 to 2026), Video Manager (2015 to 2019), Video Editor (2011 to 2015) at a SaaS company, plus freelance motion design and lecturing video marketing at WSB University (2015 to 2018). Tools: After Effects, Premiere Pro, Figma, Remotion, Claude Code, ElevenLabs, Screen Studio. Thirteen recommendations from colleagues.
+- [Home](https://imstruzik.com/): 12 selected product videos, 13 recommendations from colleagues, tools he built.
+- [Video CV](https://imstruzik.com/cv/): roles, dates, skills and recommendations, laid out like a video page.
+- [Po polsku](https://imstruzik.com/pl/): a page in Polish for companies looking for a motion designer in Gdańsk or remotely.
 
-## Case studies: tools Marcin built
+## Case studies
 
-- [Email Blur](https://imstruzik.com/#case-email-blur): a browser extension that blurs every email address on screen before recording a product demo. Before: about 40 shots with an email per 3-minute video, about 6 minutes of manual masking each, about 4 hours per video. After: one click, zero masking. Runs locally, no data sent.
-- [Brand video library](https://imstruzik.com/#case-brand-library): a searchable library built with AI coding tools on top of Dropbox, for a team shipping up to 10 videos a day, so social, PPC and Customer Success find the latest version in every format (9:16, 4:5, 16:9) without digging through Jira, Trello or Asana. Static site, read-only access, no backend; built as an alternative to paid brand asset platforms.
-- [Friday 17:42](https://imstruzik.com/play/): a 2D office platformer game, 6 levels.
+- [PPC shorts at scale](https://imstruzik.com/work/ppc-shorts/): about 100 ad files for a SaaS paid social campaign, cut from creator clips in under 20 hours, in every format and placement.
+- [Email Blur](https://imstruzik.com/work/email-blur/): a free browser extension that blurs every email address on screen before recording a product demo. About 40 shots per 3-minute video at about 6 minutes of masking each used to take about 4 hours. Now it takes one click. Runs locally, no data sent.
+- [Brand video library](https://imstruzik.com/work/brand-library/): a searchable library on top of Dropbox for a team shipping up to 10 videos a day. Static site, read-only access, no backend.
+- [Safe Zone Checker](https://imstruzik.com/work/safe-zones/): one safe area for Reels, TikTok and Shorts. On a 9:16 frame all text stays between 70 and 940 px across and 288 and 1248 px down. A QA script checks every export.
+- [Hook variants](https://imstruzik.com/work/hook-variants/): one shared edit in Remotion with several openings, about 2 minutes per extra version instead of 20.
+- [Friday 17:42](https://imstruzik.com/play/): a 2D office platformer game with 6 levels.
 
-## The AI Cut
+## Articles on SaaS product video and AI
 
-All notes: https://imstruzik.com/notes/
+- [Explainer Video Cost: Why Agencies Charge $5,000 or More](https://imstruzik.com/notes/agency-video-cost/): what an agency quote pays for (median $5,400 per 60-second explainer), when an agency is the right choice, and a calculator for agency versus an in-house motion designer.
+- [How to Make 100 Video Ads From One Shoot](https://imstruzik.com/notes/video-ad-variations/): hooks plus one shared body, four sizes, file naming, a planner that counts files.
+- [Brandfolder Alternatives for Teams That Keep Video in Dropbox](https://imstruzik.com/notes/brandfolder-alternative/): prices of paid tools and how to build a searchable page over Dropbox.
+- [Video Brief Template for Product Videos](https://imstruzik.com/notes/product-video-brief/): a filled-in one-page example and a free PDF template.
+- [Free AI Tools for Video Creators](https://imstruzik.com/notes/free-ai-video-tools/): the free tools he uses for scripts, voiceover, captions, footage and mockups, with free-tier limits.
+- [How to Write an AI Video Script People Watch to the End](https://imstruzik.com/notes/ai-video-script/): a three-question brief about the viewer, five hooks, keep one.
+- [AI Video Editing: 7 Tasks to Hand Over, 3 to Keep](https://imstruzik.com/notes/ai-video-editing/): seven tasks go from about 5.5 hours to about 54 minutes per video. Pacing, UI-animation timing and story order stay human.
+- [The AI Tools for Video I Stopped Using, and the 4 I Would Keep](https://imstruzik.com/notes/ai-tools-for-video/): ChatGPT, ElevenLabs, Seedance 2.0 and WhisperX stayed.
 
-- [Free AI Tools for Video Creators: The Resources I Actually Use](https://imstruzik.com/notes/free-ai-video-tools/): free, no-affiliate-link tools for scripting, voiceover, captions, stock footage and mockups, with free-tier limits noted.
-- [How to Write an AI Video Script People Watch to the End](https://imstruzik.com/notes/ai-video-script/): start from a three-question brief (the viewer's problem, the frustration that opens the video, the one takeaway), ask AI for five hooks, keep one.
-- [AI Video Editing: 7 Tasks to Hand Over Today, and 3 You Never Should](https://imstruzik.com/notes/ai-video-editing/): automate captions, silence removal, resizing, transcription, noise cleanup, first-pass color and B-roll tagging (about 5.5 hours down to under an hour per video); keep pacing, UI-animation timing and story order human.
-- [The AI Tools for Video I Stopped Using, and the 4 I Would Keep](https://imstruzik.com/notes/ai-tools-for-video/): the test is whether a tool removes a step or adds a check. Kept: ChatGPT, ElevenLabs, Seedance 2.0, WhisperX.
+## Free, no signup
 
-## Free downloads
-
-https://imstruzik.com/downloads/: Email Blur, a browser extension Marcin built that blurs every email address on a web page before you record your screen (source: https://github.com/struzikmarcin-coder/portfolio/tree/main/tools/email-blur), plus the Product Video Brief, AI Video Script Prompt Pack, Before You Hit Publish checklist and My AI Stack PDFs. All free, no signup.
-
-## Contact
-
-- Open to new roles. Email: hello@imstruzik.com
-- LinkedIn: https://www.linkedin.com/in/stroozik/
-
-## What I use
-
-https://imstruzik.com/uses/: the tools Marcin uses and recommends for video work, with affiliate links marked.
+- [Free library](https://imstruzik.com/downloads/): Email Blur (source: https://github.com/struzikmarcin-coder/portfolio/tree/main/tools/email-blur), Product Video Brief, AI Video Script Prompt Pack, Before You Hit Publish checklist and My AI Stack.
+- [What I use](https://imstruzik.com/uses/): tools he uses and recommends, affiliate links marked.
